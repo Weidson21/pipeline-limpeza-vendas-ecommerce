@@ -1,0 +1,33 @@
+# Ignora tudo por padrão
+*
+
+# Mantém o próprio .gitignore
+!.gitignore
+
+# Arquivos do projeto que serão versionados
+!pipiline_limpeza.py
+!vendas_brutas_antes.csv
+!vendas_limpas_depois.csv
+!requirements.txt
+!requirements-dev.txt
+!README.md
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache e arquivos Python
+__pycache__/
+*.py[cod]
+
+# Configurações do editor
+.vscode/
+
+# Cache do MyPy
+.mypy_cache/
+
+# Banco de dados SQLite (gerado pelo pipeline)
+*.db
+*.sqlite
+*.sqlite3

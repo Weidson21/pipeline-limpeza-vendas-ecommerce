@@ -1,0 +1,414 @@
+id_pedido,data_venda,cliente,produto,categoria,preco_unitario,quantidade,valor_total,ticket_medio,ano_mes
+PED-0281,2021-01-03,Zeca do Carmo,Cafeteira Elétrica,Casa e Cozinha,161.16,4,644.64,1376.09,2021-01
+PED-0420,2021-01-06,João da Silva,Smart TV 43,Eletrônicos,1990.9,1,1990.9,1123.43,2021-01
+PED-0021,2021-01-08,Eduarda Costa,Livro de SQL,Livros,71.55,1,71.55,1457.92,2021-01
+PED-0063,2021-01-20,Olivia Cardoso,Liquidificador,Casa e Cozinha,180.61,3,541.83,1353.21,2021-01
+PED-0273,2021-01-22,Patrícia Nogueira,Tênis Esportivo,Vestuário,291.73,3,875.19,1600.56,2021-01
+PED-0417,2021-01-25,Lucas Pereira,Calça Jeans,Vestuário,136.71,4,546.84,1587.77,2021-01
+PED-0186,2021-01-29,Bruno Lima,Smartphone X10,Eletrônicos,1933.1,1,1933.1,1308.86,2021-01
+PED-0377,2021-01-30,Thiago Monteiro,Camiseta Básica,Vestuário,53.47,4,213.88,1545.82,2021-01
+PED-0425,2021-02-05,João da Silva,Fone Bluetooth,Eletrônicos,265.84,1,265.84,1123.43,2021-02
+PED-0317,2021-02-08,Lucas Pereira,Mesa Gamer,Móveis,843.3,5,4216.5,1587.77,2021-02
+PED-0166,2021-02-16,Úrsula Pinto,Livro de Python,Livros,93.69,4,374.76,1892.64,2021-02
+PED-0110,2021-02-23,Sofia Araújo,Smart TV 43,Eletrônicos,2326.71,5,11633.55,2707.47,2021-02
+PED-0184,2021-02-24,Vitor Campos,Livro de Python,Livros,97.83,2,195.66,887.44,2021-02
+PED-0370,2021-03-05,Wesley Duarte,Fone Bluetooth,Eletrônicos,267.96,4,1071.84,784.54,2021-03
+PED-0310,2021-03-06,José dos Santos,Calça Jeans,Vestuário,138.88,4,555.52,1057.09,2021-03
+PED-0295,2021-03-08,Mariana Ribeiro,Liquidificador,Casa e Cozinha,206.6,1,206.6,1475.3,2021-03
+PED-0272,2021-03-17,Rafael Moreira,Livro de Python,Livros,91.52,2,183.04,1593.53,2021-03
+PED-0326,2021-03-18,Sofia Araújo,Cafeteira Elétrica,Casa e Cozinha,164.45,2,328.9,2707.47,2021-03
+PED-0098,2021-03-20,José dos Santos,Livro de Python,Livros,90.44999999999999,2,180.9,1057.09,2021-03
+PED-0278,2021-03-22,Eduarda Costa,Carregador Turbo,Eletrônicos,81.97,1,81.97,1457.92,2021-03
+PED-0265,2021-04-04,Carla Mendes,Livro de Python,Livros,94.32,4,377.28,808.15,2021-04
+PED-0251,2021-04-10,Nicolas Teixeira,Liquidificador,Casa e Cozinha,171.07,1,171.07,640.81,2021-04
+PED-0198,2021-04-11,Isabela Martins,Calça Jeans,Vestuário,137.0,2,274.0,348.15,2021-04
+PED-0046,2021-04-16,Patrícia Nogueira,Liquidificador,Casa e Cozinha,183.85,1,183.85,1600.56,2021-04
+PED-0205,2021-04-26,Não Informado,Liquidificador,Casa e Cozinha,172.35,2,344.7,1086.44,2021-04
+PED-0128,2021-05-02,Carla Mendes,Calça Jeans,Vestuário,133.9,4,535.6,808.15,2021-05
+PED-0078,2021-05-03,Rafael Moreira,Livro de Python,Livros,83.25,3,249.75,1593.53,2021-05
+PED-0244,2021-05-10,Não Informado,Tênis Esportivo,Vestuário,296.34,5,1481.7,1086.44,2021-05
+PED-0074,2021-05-11,Zeca do Carmo,Jogo de Panelas,Casa e Cozinha,322.86,4,1291.44,1376.09,2021-05
+PED-0286,2021-05-12,Lucas Pereira,Cafeteira Elétrica,Casa e Cozinha,157.83,2,315.66,1587.77,2021-05
+PED-0109,2021-05-13,João da Silva,Cadeira de Escritório,Móveis,678.54,1,678.54,1123.43,2021-05
+PED-0421,2021-05-17,Lucas Pereira,Liquidificador,Casa e Cozinha,208.67,3,626.01,1587.77,2021-05
+PED-0308,2021-05-21,João da Silva,Tênis Esportivo,Vestuário,281.19,2,562.38,1123.43,2021-05
+PED-0012,2021-05-26,Bruno Lima,Cafeteira Elétrica,Casa e Cozinha,150.95,5,754.75,1308.86,2021-05
+PED-0391,2021-05-28,Eduarda Costa,Mesa Gamer,Móveis,914.18,1,914.18,1457.92,2021-05
+PED-0211,2021-06-01,Renato Vieira,Camiseta Básica,Vestuário,54.41,1,54.41,1429.41,2021-06
+PED-0240,2021-06-03,Diego Alves,Fone Bluetooth,Eletrônicos,252.63,1,252.63,1780.57,2021-06
+PED-0107,2021-06-07,Queila Freitas,Calça Jeans,Vestuário,136.32,5,681.6,1361.03,2021-06
+PED-0409,2021-06-07,Isabela Martins,Camiseta Básica,Vestuário,54.47,4,217.88,348.15,2021-06
+PED-0126,2021-06-11,Olivia Cardoso,Camiseta Básica,Vestuário,45.33,2,90.66,1353.21,2021-06
+PED-0187,2021-06-11,Gabriela Nunes,Camiseta Básica,Vestuário,45.74,2,91.48,1748.66,2021-06
+PED-0456,2021-06-22,Felipe Rocha,Livro de Python,Livros,85.98,2,171.96,1368.86,2021-06
+PED-0092,2021-06-23,Mariana Ribeiro,Carregador Turbo,Eletrônicos,81.42,4,325.68,1475.3,2021-06
+PED-0041,2021-06-27,Olivia Cardoso,Calça Jeans,Vestuário,149.74,2,299.48,1353.21,2021-06
+PED-0233,2021-06-30,Nicolas Teixeira,Livro de Python,Livros,94.64,1,94.64,640.81,2021-06
+PED-0089,2021-07-04,Queila Freitas,Fone Bluetooth,Eletrônicos,257.13,5,1285.65,1361.03,2021-07
+PED-0428,2021-07-05,Yasmin Lopes,Cadeira de Escritório,Móveis,679.12,1,679.12,788.95,2021-07
+PED-0007,2021-07-06,Patrícia Nogueira,Carregador Turbo,Eletrônicos,80.05,5,400.25,1600.56,2021-07
+PED-0358,2021-07-09,Ana Souza,Livro de Python,Livros,84.54,1,84.54,1390.36,2021-07
+PED-0043,2021-07-10,Mariana Ribeiro,Liquidificador,Casa e Cozinha,201.03,3,603.09,1475.3,2021-07
+PED-0177,2021-07-10,Olivia Cardoso,Calça Jeans,Vestuário,142.19,3,426.57,1353.21,2021-07
+PED-0077,2021-07-14,Karina Barros,Tênis Esportivo,Vestuário,294.86,4,1179.44,2067.71,2021-07
+PED-0299,2021-07-17,Karina Barros,Liquidificador,Casa e Cozinha,191.84,1,191.84,2067.71,2021-07
+PED-0392,2021-07-19,Felipe Rocha,Camiseta Básica,Vestuário,53.1,4,212.4,1368.86,2021-07
+PED-0127,2021-07-25,Wesley Duarte,Cadeira de Escritório,Móveis,662.5,4,2650.0,784.54,2021-07
+PED-0183,2021-07-25,Diego Alves,Livro de SQL,Livros,70.66,2,141.32,1780.57,2021-07
+PED-0004,2021-07-26,Olivia Cardoso,Fone Bluetooth,Eletrônicos,267.66,5,1338.3,1353.21,2021-07
+PED-0219,2021-07-26,Patrícia Nogueira,Fone Bluetooth,Eletrônicos,253.03,2,506.06,1600.56,2021-07
+PED-0382,2021-08-01,Lucas Pereira,Tênis Esportivo,Vestuário,286.72,5,1433.6,1587.77,2021-08
+PED-0031,2021-08-07,Henrique Dias,Livro de Python,Livros,96.38,5,481.9,1639.81,2021-08
+PED-0020,2021-08-08,Eduarda Costa,Carregador Turbo,Eletrônicos,76.14,1,76.14,1457.92,2021-08
+PED-0397,2021-08-19,Vitor Campos,Camiseta Básica,Vestuário,51.44,3,154.32,887.44,2021-08
+PED-0139,2021-08-20,Vitor Campos,Smart TV 43,Eletrônicos,2391.37,2,4782.74,887.44,2021-08
+PED-0214,2021-08-25,Mariana Ribeiro,Fone Bluetooth,Eletrônicos,248.58,2,497.16,1475.3,2021-08
+PED-0431,2021-08-25,Olivia Cardoso,Fone Bluetooth,Eletrônicos,241.31,2,482.62,1353.21,2021-08
+PED-0379,2021-08-26,Olivia Cardoso,Smartphone X10,Eletrônicos,1953.96,4,7815.84,1353.21,2021-08
+PED-0338,2021-08-31,José dos Santos,Fone Bluetooth,Eletrônicos,252.77,2,505.54,1057.09,2021-08
+PED-0313,2021-09-03,Não Informado,Livro de Python,Livros,85.87,3,257.61,1086.44,2021-09
+PED-0044,2021-09-05,Karina Barros,Camiseta Básica,Vestuário,47.42,3,142.26,2067.71,2021-09
+PED-0362,2021-09-24,Renato Vieira,Jogo de Panelas,Casa e Cozinha,345.96,5,1729.8,1429.41,2021-09
+PED-0383,2021-09-24,Zeca do Carmo,Fone Bluetooth,Eletrônicos,267.71,4,1070.84,1376.09,2021-09
+PED-0178,2021-09-25,Paulo Gomes,Calça Jeans,Vestuário,139.21,2,278.42,2468.61,2021-09
+PED-0304,2021-09-26,Felipe Rocha,Liquidificador,Casa e Cozinha,194.7,5,973.5,1368.86,2021-09
+PED-0066,2021-09-27,João da Silva,Cafeteira Elétrica,Casa e Cozinha,155.58,2,311.16,1123.43,2021-09
+PED-0411,2021-09-28,João da Silva,Liquidificador,Casa e Cozinha,182.46,4,729.84,1123.43,2021-09
+PED-0036,2021-10-05,Felipe Rocha,Fone Bluetooth,Eletrônicos,257.03,3,771.09,1368.86,2021-10
+PED-0306,2021-10-07,Paulo Gomes,Smartphone X10,Eletrônicos,1709.95,5,8549.75,2468.61,2021-10
+PED-0447,2021-10-07,Maria de Souza,Smart TV 43,Eletrônicos,2049.19,1,2049.19,2354.91,2021-10
+PED-0238,2021-10-08,Renato Vieira,Cafeteira Elétrica,Casa e Cozinha,163.28,5,816.4,1429.41,2021-10
+PED-0165,2021-10-18,Karina Barros,Fone Bluetooth,Eletrônicos,230.71,3,692.13,2067.71,2021-10
+PED-0182,2021-10-20,Não Informado,Cadeira de Escritório,Móveis,768.9,4,3075.6,1086.44,2021-10
+PED-0400,2021-10-24,Thiago Monteiro,Smartphone X10,Eletrônicos,2048.28,2,4096.56,1545.82,2021-10
+PED-0378,2021-10-25,José dos Santos,Calça Jeans,Vestuário,153.44,2,306.88,1057.09,2021-10
+PED-0255,2021-10-27,Wesley Duarte,Camiseta Básica,Vestuário,51.73,5,258.65,784.54,2021-10
+PED-0434,2021-10-29,Diego Alves,Liquidificador,Casa e Cozinha,190.33,1,190.33,1780.57,2021-10
+PED-0191,2021-11-04,Patrícia Nogueira,Calça Jeans,Vestuário,136.63,5,683.15,1600.56,2021-11
+PED-0112,2021-11-10,Felipe Rocha,Livro de SQL,Livros,69.27,2,138.54,1368.86,2021-11
+PED-0070,2021-11-13,Úrsula Pinto,Cafeteira Elétrica,Casa e Cozinha,167.65,4,670.6,1892.64,2021-11
+PED-0331,2021-11-16,Patrícia Nogueira,Smart TV 43,Eletrônicos,2191.535,1,2191.54,1600.56,2021-11
+PED-0438,2021-11-17,Mariana Ribeiro,Liquidificador,Casa e Cozinha,192.26,5,961.3,1475.3,2021-11
+PED-0212,2021-11-18,Karina Barros,Cafeteira Elétrica,Casa e Cozinha,172.36,2,344.72,2067.71,2021-11
+PED-0455,2021-11-20,Wesley Duarte,Cafeteira Elétrica,Casa e Cozinha,146.54,3,439.62,784.54,2021-11
+PED-0239,2021-11-25,Paulo Gomes,Mesa Gamer,Móveis,883.66,5,4418.3,2468.61,2021-11
+PED-0258,2021-11-26,Não Informado,Jogo de Panelas,Casa e Cozinha,333.4,5,1667.0,1086.44,2021-11
+PED-0094,2021-11-29,Wesley Duarte,Cafeteira Elétrica,Casa e Cozinha,155.96,4,623.84,784.54,2021-11
+PED-0246,2021-12-05,Paulo Gomes,Livro de SQL,Livros,74.84,1,74.84,2468.61,2021-12
+PED-0172,2021-12-11,Sofia Araújo,Smart TV 43,Eletrônicos,2215.54,5,11077.7,2707.47,2021-12
+PED-0152,2021-12-17,Patrícia Nogueira,Cadeira de Escritório,Móveis,631.23,3,1893.69,1600.56,2021-12
+PED-0204,2021-12-22,Sofia Araújo,Calça Jeans,Vestuário,152.08,4,608.32,2707.47,2021-12
+PED-0073,2021-12-24,Patrícia Nogueira,Carregador Turbo,Eletrônicos,79.3,3,237.9,1600.56,2021-12
+PED-0271,2021-12-26,Carla Mendes,Liquidificador,Casa e Cozinha,191.86,5,959.3,808.15,2021-12
+PED-0298,2021-12-28,Eduarda Costa,Liquidificador,Casa e Cozinha,201.51,1,201.51,1457.92,2021-12
+PED-0292,2022-01-01,Lucas Pereira,Fone Bluetooth,Eletrônicos,252.63,2,505.26,1587.77,2022-01
+PED-0349,2022-01-01,João da Silva,Fone Bluetooth,Eletrônicos,245.75,3,737.25,1123.43,2022-01
+PED-0232,2022-01-05,Paulo Gomes,Carregador Turbo,Eletrônicos,76.97,5,384.85,2468.61,2022-01
+PED-0322,2022-01-05,Queila Freitas,Fone Bluetooth,Eletrônicos,233.25,3,699.75,1361.03,2022-01
+PED-0102,2022-01-09,Carla Mendes,Mesa Gamer,Móveis,896.04,3,2688.12,808.15,2022-01
+PED-0242,2022-01-10,Mariana Ribeiro,Calça Jeans,Vestuário,148.71,1,148.71,1475.3,2022-01
+PED-0340,2022-01-12,Paulo Gomes,Mesa Gamer,Móveis,926.82,2,1853.64,2468.61,2022-01
+PED-0405,2022-01-14,Lucas Pereira,Livro de SQL,Livros,77.94,4,311.76,1587.77,2022-01
+PED-0315,2022-01-31,Mariana Ribeiro,Livro de Python,Livros,96.94,2,193.88,1475.3,2022-01
+PED-0321,2022-01-31,Henrique Dias,Jogo de Panelas,Casa e Cozinha,341.88,4,1367.52,1639.81,2022-01
+PED-0289,2022-02-03,Mariana Ribeiro,Smart TV 43,Eletrônicos,2245.78,1,2245.78,1475.3,2022-02
+PED-0223,2022-02-16,Henrique Dias,Carregador Turbo,Eletrônicos,74.99,1,74.99,1639.81,2022-02
+PED-0143,2022-02-21,Carla Mendes,Tênis Esportivo,Vestuário,284.48,1,284.48,808.15,2022-02
+PED-0284,2022-02-22,Maria de Souza,Cadeira de Escritório,Móveis,685.55,2,1371.1,2354.91,2022-02
+PED-0337,2022-02-28,Sofia Araújo,Liquidificador,Casa e Cozinha,191.5,5,957.5,2707.47,2022-02
+PED-0197,2022-03-02,Olivia Cardoso,Jogo de Panelas,Casa e Cozinha,339.98,2,679.96,1353.21,2022-03
+PED-0174,2022-03-06,Sofia Araújo,Livro de Python,Livros,95.51,5,477.55,2707.47,2022-03
+PED-0079,2022-03-12,Paulo Gomes,Fone Bluetooth,Eletrônicos,253.79,5,1268.95,2468.61,2022-03
+PED-0093,2022-03-15,Zeca do Carmo,Calça Jeans,Vestuário,134.55,3,403.65,1376.09,2022-03
+PED-0081,2022-03-17,Olivia Cardoso,Fone Bluetooth,Eletrônicos,262.2,2,524.4,1353.21,2022-03
+PED-0140,2022-03-21,Zeca do Carmo,Liquidificador,Casa e Cozinha,179.81,2,359.62,1376.09,2022-03
+PED-0136,2022-03-23,Bruno Lima,Camiseta Básica,Vestuário,53.06,1,53.06,1308.86,2022-03
+PED-0404,2022-03-23,João da Silva,Mesa Gamer,Móveis,941.62,4,3766.48,1123.43,2022-03
+PED-0279,2022-03-26,Thiago Monteiro,Livro de SQL,Livros,74.63,2,149.26,1545.82,2022-03
+PED-0266,2022-03-27,Mariana Ribeiro,Liquidificador,Casa e Cozinha,176.85,5,884.25,1475.3,2022-03
+PED-0291,2022-03-28,Henrique Dias,Tênis Esportivo,Vestuário,307.92,3,923.76,1639.81,2022-03
+PED-0199,2022-04-01,José dos Santos,Livro de SQL,Livros,74.84,1,74.84,1057.09,2022-04
+PED-0229,2022-04-01,Úrsula Pinto,Calça Jeans,Vestuário,146.24,2,292.48,1892.64,2022-04
+PED-0138,2022-04-02,Zeca do Carmo,Jogo de Panelas,Casa e Cozinha,323.82,4,1295.28,1376.09,2022-04
+PED-0225,2022-04-07,Isabela Martins,Livro de SQL,Livros,70.73,2,141.46,348.15,2022-04
+PED-0215,2022-04-09,Sofia Araújo,Liquidificador,Casa e Cozinha,188.57,5,942.85,2707.47,2022-04
+PED-0446,2022-04-29,Diego Alves,Camiseta Básica,Vestuário,51.76,4,207.04,1780.57,2022-04
+PED-0015,2022-04-30,Paulo Gomes,Fone Bluetooth,Eletrônicos,271.21,3,813.63,2468.61,2022-04
+PED-0099,2022-05-02,Bruno Lima,Fone Bluetooth,Eletrônicos,263.7,2,527.4,1308.86,2022-05
+PED-0449,2022-05-03,Zeca do Carmo,Liquidificador,Casa e Cozinha,204.51,2,409.02,1376.09,2022-05
+PED-0407,2022-05-04,Úrsula Pinto,Carregador Turbo,Eletrônicos,87.59,3,262.77,1892.64,2022-05
+PED-0010,2022-05-06,Renato Vieira,Livro de SQL,Livros,79.5,5,397.5,1429.41,2022-05
+PED-0158,2022-05-13,Felipe Rocha,Mesa Gamer,Móveis,972.1,3,2916.3,1368.86,2022-05
+PED-0014,2022-05-25,Rafael Moreira,Livro de Python,Livros,96.4,1,96.4,1593.53,2022-05
+PED-0245,2022-05-25,Vitor Campos,Tênis Esportivo,Vestuário,286.72,2,573.44,887.44,2022-05
+PED-0293,2022-05-27,Lucas Pereira,Smart TV 43,Eletrônicos,2079.91,5,10399.55,1587.77,2022-05
+PED-0307,2022-05-27,Yasmin Lopes,Jogo de Panelas,Casa e Cozinha,345.5,3,1036.5,788.95,2022-05
+PED-0386,2022-05-29,Ana Souza,Fone Bluetooth,Eletrônicos,253.47,3,760.41,1390.36,2022-05
+PED-0264,2022-05-31,Sofia Araújo,Fone Bluetooth,Eletrônicos,227.62,1,227.62,2707.47,2022-05
+PED-0268,2022-06-02,Felipe Rocha,Smart TV 43,Eletrônicos,2250.41,1,2250.41,1368.86,2022-06
+PED-0450,2022-06-05,Bruno Lima,Camiseta Básica,Vestuário,49.3,3,147.9,1308.86,2022-06
+PED-0087,2022-06-09,Thiago Monteiro,Smart TV 43,Eletrônicos,2024.31,5,10121.55,1545.82,2022-06
+PED-0459,2022-06-21,Olivia Cardoso,Smartphone X10,Eletrônicos,1820.18,4,7280.72,1353.21,2022-06
+PED-0118,2022-06-26,Zeca do Carmo,Tênis Esportivo,Vestuário,277.94,4,1111.76,1376.09,2022-06
+PED-0325,2022-06-27,Sofia Araújo,Calça Jeans,Vestuário,130.28,4,521.12,2707.47,2022-06
+PED-0458,2022-06-30,Paulo Gomes,Smart TV 43,Eletrônicos,2395.17,4,9580.68,2468.61,2022-06
+PED-0116,2022-07-02,Eduarda Costa,Smart TV 43,Eletrônicos,2184.25,2,4368.5,1457.92,2022-07
+PED-0189,2022-07-05,Diego Alves,Carregador Turbo,Eletrônicos,77.85,4,311.4,1780.57,2022-07
+PED-0001,2022-07-18,Eduarda Costa,Cadeira de Escritório,Móveis,645.49,5,3227.45,1457.92,2022-07
+PED-0316,2022-07-18,Thiago Monteiro,Calça Jeans,Vestuário,146.4,1,146.4,1545.82,2022-07
+PED-0002,2022-07-24,Ana Souza,Smart TV 43,Eletrônicos,2176.66,1,2176.66,1390.36,2022-07
+PED-0025,2022-07-25,Zeca do Carmo,Smart TV 43,Eletrônicos,2154.35,2,4308.7,1376.09,2022-07
+PED-0042,2022-07-27,Wesley Duarte,Livro de Python,Livros,85.56,4,342.24,784.54,2022-07
+PED-0297,2022-07-27,Sofia Araújo,Calça Jeans,Vestuário,149.81,2,299.62,2707.47,2022-07
+PED-0401,2022-07-29,Patrícia Nogueira,Mesa Gamer,Móveis,912.26,5,4561.3,1600.56,2022-07
+PED-0309,2022-08-01,Wesley Duarte,Carregador Turbo,Eletrônicos,87.45,3,262.35,784.54,2022-08
+PED-0333,2022-08-05,Wesley Duarte,Camiseta Básica,Vestuário,46.61,3,139.83,784.54,2022-08
+PED-0033,2022-08-09,Karina Barros,Camiseta Básica,Vestuário,49.3,4,197.2,2067.71,2022-08
+PED-0343,2022-08-09,Nicolas Teixeira,Camiseta Básica,Vestuário,52.63,2,105.26,640.81,2022-08
+PED-0065,2022-08-10,Henrique Dias,Cafeteira Elétrica,Casa e Cozinha,167.74,3,503.22,1639.81,2022-08
+PED-0085,2022-08-16,Ana Souza,Mesa Gamer,Móveis,925.12,2,1850.24,1390.36,2022-08
+PED-0253,2022-08-19,Tatiane Farias,Smart TV 43,Eletrônicos,2071.33,5,10356.65,1985.2,2022-08
+PED-0056,2022-08-21,Isabela Martins,Liquidificador,Casa e Cozinha,206.33,1,206.33,348.15,2022-08
+PED-0410,2022-08-21,Ana Souza,Mesa Gamer,Móveis,925.94,4,3703.76,1390.36,2022-08
+PED-0175,2022-08-23,Isabela Martins,Calça Jeans,Vestuário,153.3,2,306.6,348.15,2022-08
+PED-0133,2022-08-28,Henrique Dias,Mesa Gamer,Móveis,831.04,5,4155.2,1639.81,2022-08
+PED-0389,2022-09-05,Renato Vieira,Tênis Esportivo,Vestuário,309.54,1,309.54,1429.41,2022-09
+PED-0018,2022-09-07,Tatiane Farias,Carregador Turbo,Eletrônicos,82.64,5,413.2,1985.2,2022-09
+PED-0437,2022-09-13,Felipe Rocha,Carregador Turbo,Eletrônicos,80.81,5,404.05,1368.86,2022-09
+PED-0050,2022-09-22,José dos Santos,Fone Bluetooth,Eletrônicos,227.89,5,1139.45,1057.09,2022-09
+PED-0194,2022-09-22,Queila Freitas,Cadeira de Escritório,Móveis,682.58,1,682.58,1361.03,2022-09
+PED-0117,2022-09-24,Carla Mendes,Jogo de Panelas,Casa e Cozinha,347.58,3,1042.74,808.15,2022-09
+PED-0086,2022-09-28,Henrique Dias,Jogo de Panelas,Casa e Cozinha,320.41,3,961.23,1639.81,2022-09
+PED-0360,2022-10-02,Zeca do Carmo,Jogo de Panelas,Casa e Cozinha,368.53,3,1105.59,1376.09,2022-10
+PED-0270,2022-10-04,Henrique Dias,Tênis Esportivo,Vestuário,280.02,4,1120.08,1639.81,2022-10
+PED-0088,2022-10-10,Carla Mendes,Livro de SQL,Livros,81.96,1,81.96,808.15,2022-10
+PED-0441,2022-10-11,Mariana Ribeiro,Liquidificador,Casa e Cozinha,193.24,2,386.48,1475.3,2022-10
+PED-0125,2022-10-12,Rafael Moreira,Mesa Gamer,Móveis,936.79,3,2810.37,1593.53,2022-10
+PED-0209,2022-10-17,Renato Vieira,Smart TV 43,Eletrônicos,2131.63,1,2131.63,1429.41,2022-10
+PED-0330,2022-10-19,Úrsula Pinto,Calça Jeans,Vestuário,135.66,1,135.66,1892.64,2022-10
+PED-0261,2022-10-20,Maria de Souza,Smartphone X10,Eletrônicos,1969.27,5,9846.35,2354.91,2022-10
+PED-0318,2022-10-22,Queila Freitas,Calça Jeans,Vestuário,137.38,1,137.38,1361.03,2022-10
+PED-0367,2022-10-29,José dos Santos,Cafeteira Elétrica,Casa e Cozinha,162.97,1,162.97,1057.09,2022-10
+PED-0196,2022-10-31,Isabela Martins,Livro de Python,Livros,87.98,4,351.92,348.15,2022-10
+PED-0132,2022-11-07,Yasmin Lopes,Liquidificador,Casa e Cozinha,199.54,4,798.16,788.95,2022-11
+PED-0277,2022-11-08,Paulo Gomes,Cadeira de Escritório,Móveis,700.6800000000001,1,700.68,2468.61,2022-11
+PED-0059,2022-11-11,Patrícia Nogueira,Jogo de Panelas,Casa e Cozinha,382.47,1,382.47,1600.56,2022-11
+PED-0154,2022-11-11,Yasmin Lopes,Cadeira de Escritório,Móveis,755.41,3,2266.23,788.95,2022-11
+PED-0200,2022-11-11,Olivia Cardoso,Livro de Python,Livros,83.23,2,166.46,1353.21,2022-11
+PED-0144,2022-11-13,Não Informado,Liquidificador,Casa e Cozinha,178.84,2,357.68,1086.44,2022-11
+PED-0120,2022-11-14,Queila Freitas,Smartphone X10,Eletrônicos,1724.7,5,8623.5,1361.03,2022-11
+PED-0355,2022-11-18,José dos Santos,Livro de SQL,Livros,75.45,2,150.9,1057.09,2022-11
+PED-0301,2022-11-22,Thiago Monteiro,Livro de SQL,Livros,69.92,5,349.6,1545.82,2022-11
+PED-0067,2022-11-25,Olivia Cardoso,Livro de Python,Livros,86.22,1,86.22,1353.21,2022-11
+PED-0115,2022-11-28,Karina Barros,Liquidificador,Casa e Cozinha,188.55,5,942.75,2067.71,2022-11
+PED-0124,2022-12-03,Vitor Campos,Liquidificador,Casa e Cozinha,205.55,3,616.65,887.44,2022-12
+PED-0375,2022-12-05,Ana Souza,Cafeteira Elétrica,Casa e Cozinha,145.6,5,728.0,1390.36,2022-12
+PED-0436,2022-12-05,Rafael Moreira,Jogo de Panelas,Casa e Cozinha,333.22,4,1332.88,1593.53,2022-12
+PED-0356,2022-12-26,Eduarda Costa,Livro de Python,Livros,97.38,2,194.76,1457.92,2022-12
+PED-0101,2023-01-02,Lucas Pereira,Camiseta Básica,Vestuário,52.37,2,104.74,1587.77,2023-01
+PED-0202,2023-01-06,Maria de Souza,Tênis Esportivo,Vestuário,286.72,3,860.16,2354.91,2023-01
+PED-0163,2023-01-07,Maria de Souza,Jogo de Panelas,Casa e Cozinha,317.48,5,1587.4,2354.91,2023-01
+PED-0260,2023-01-09,Zeca do Carmo,Cadeira de Escritório,Móveis,676.37,4,2705.48,1376.09,2023-01
+PED-0296,2023-01-11,Isabela Martins,Cafeteira Elétrica,Casa e Cozinha,147.13,4,588.52,348.15,2023-01
+PED-0302,2023-01-14,Queila Freitas,Liquidificador,Casa e Cozinha,200.57,2,401.14,1361.03,2023-01
+PED-0451,2023-01-24,Ana Souza,Calça Jeans,Vestuário,139.21,3,417.63,1390.36,2023-01
+PED-0019,2023-01-27,Olivia Cardoso,Fone Bluetooth,Eletrônicos,252.63,5,1263.15,1353.21,2023-01
+PED-0022,2023-01-27,Eduarda Costa,Jogo de Panelas,Casa e Cozinha,317.43,2,634.86,1457.92,2023-01
+PED-0274,2023-01-27,Vitor Campos,Smart TV 43,Eletrônicos,2191.535,1,2191.54,887.44,2023-01
+PED-0096,2023-01-31,Diego Alves,Smartphone X10,Eletrônicos,1953.55,4,7814.2,1780.57,2023-01
+PED-0142,2023-02-10,Rafael Moreira,Tênis Esportivo,Vestuário,278.86,4,1115.44,1593.53,2023-02
+PED-0430,2023-02-17,Queila Freitas,Carregador Turbo,Eletrônicos,85.25,3,255.75,1361.03,2023-02
+PED-0256,2023-02-21,Maria de Souza,Mesa Gamer,Móveis,929.51,2,1859.02,2354.91,2023-02
+PED-0327,2023-02-23,Queila Freitas,Cadeira de Escritório,Móveis,738.73,4,2954.92,1361.03,2023-02
+PED-0311,2023-02-28,Olivia Cardoso,Livro de Python,Livros,93.76,3,281.28,1353.21,2023-02
+PED-0208,2023-03-13,Zeca do Carmo,Mesa Gamer,Móveis,980.66,4,3922.64,1376.09,2023-03
+PED-0381,2023-03-13,Vitor Campos,Camiseta Básica,Vestuário,51.44,1,51.44,887.44,2023-03
+PED-0161,2023-03-16,Tatiane Farias,Tênis Esportivo,Vestuário,286.72,4,1146.88,1985.2,2023-03
+PED-0250,2023-03-16,José dos Santos,Smart TV 43,Eletrônicos,2032.2,4,8128.8,1057.09,2023-03
+PED-0328,2023-03-19,Karina Barros,Smart TV 43,Eletrônicos,2169.07,2,4338.14,2067.71,2023-03
+PED-0006,2023-03-22,Úrsula Pinto,Smart TV 43,Eletrônicos,2267.36,5,11336.8,1892.64,2023-03
+PED-0129,2023-03-25,Felipe Rocha,Smartphone X10,Eletrônicos,2088.82,3,6266.46,1368.86,2023-03
+PED-0218,2023-03-25,Patrícia Nogueira,Fone Bluetooth,Eletrônicos,244.31,4,977.24,1600.56,2023-03
+PED-0060,2023-03-26,Patrícia Nogueira,Calça Jeans,Vestuário,143.35,5,716.75,1600.56,2023-03
+PED-0075,2023-04-03,Diego Alves,Smartphone X10,Eletrônicos,2089.35,5,10446.75,1780.57,2023-04
+PED-0017,2023-04-07,Renato Vieira,Cadeira de Escritório,Móveis,750.55,3,2251.65,1429.41,2023-04
+PED-0433,2023-04-08,José dos Santos,Calça Jeans,Vestuário,131.51,3,394.53,1057.09,2023-04
+PED-0288,2023-04-11,Não Informado,Calça Jeans,Vestuário,144.65,3,433.95,1086.44,2023-04
+PED-0013,2023-04-14,Diego Alves,Livro de Python,Livros,89.41,1,89.41,1780.57,2023-04
+PED-0222,2023-04-14,Zeca do Carmo,Liquidificador,Casa e Cozinha,178.94,2,357.88,1376.09,2023-04
+PED-0448,2023-04-14,Vitor Campos,Livro de SQL,Livros,68.36,5,341.8,887.44,2023-04
+PED-0162,2023-04-18,Eduarda Costa,Livro de SQL,Livros,80.11,5,400.55,1457.92,2023-04
+PED-0062,2023-04-24,Maria de Souza,Carregador Turbo,Eletrônicos,75.81,2,151.62,2354.91,2023-04
+PED-0141,2023-04-27,Bruno Lima,Cadeira de Escritório,Móveis,702.87,5,3514.35,1308.86,2023-04
+PED-0419,2023-04-29,Olivia Cardoso,Cadeira de Escritório,Móveis,700.6800000000001,5,3503.4,1353.21,2023-04
+PED-0320,2023-05-02,Maria de Souza,Calça Jeans,Vestuário,141.52,5,707.6,2354.91,2023-05
+PED-0372,2023-05-02,Renato Vieira,Fone Bluetooth,Eletrônicos,231.77,3,695.31,1429.41,2023-05
+PED-0243,2023-05-03,Paulo Gomes,Livro de SQL,Livros,69.8,4,279.2,2468.61,2023-05
+PED-0237,2023-05-04,Diego Alves,Smartphone X10,Eletrônicos,1916.425,4,7665.7,1780.57,2023-05
+PED-0371,2023-05-05,Patrícia Nogueira,Livro de SQL,Livros,81.26,4,325.04,1600.56,2023-05
+PED-0346,2023-05-10,Yasmin Lopes,Livro de Python,Livros,93.71,5,468.55,788.95,2023-05
+PED-0034,2023-05-11,Zeca do Carmo,Tênis Esportivo,Vestuário,273.64,4,1094.56,1376.09,2023-05
+PED-0181,2023-05-15,Paulo Gomes,Calça Jeans,Vestuário,148.77,2,297.54,2468.61,2023-05
+PED-0105,2023-05-23,Olivia Cardoso,Camiseta Básica,Vestuário,49.36,1,49.36,1353.21,2023-05
+PED-0241,2023-05-23,Diego Alves,Livro de Python,Livros,93.08,5,465.4,1780.57,2023-05
+PED-0350,2023-05-26,Carla Mendes,Livro de SQL,Livros,68.42,5,342.1,808.15,2023-05
+PED-0457,2023-05-29,Eduarda Costa,Smartphone X10,Eletrônicos,1862.3,4,7449.2,1457.92,2023-05
+PED-0164,2023-06-01,Diego Alves,Livro de Python,Livros,86.87,4,347.48,1780.57,2023-06
+PED-0051,2023-06-04,Thiago Monteiro,Fone Bluetooth,Eletrônicos,254.8,3,764.4,1545.82,2023-06
+PED-0026,2023-06-09,Maria de Souza,Smartphone X10,Eletrônicos,1751.1,5,8755.5,2354.91,2023-06
+PED-0035,2023-06-12,Mariana Ribeiro,Liquidificador,Casa e Cozinha,179.24,4,716.96,1475.3,2023-06
+PED-0052,2023-06-25,Felipe Rocha,Liquidificador,Casa e Cozinha,190.62,3,571.86,1368.86,2023-06
+PED-0082,2023-06-27,Paulo Gomes,Cadeira de Escritório,Móveis,641.33,5,3206.65,2468.61,2023-06
+PED-0247,2023-07-05,Paulo Gomes,Fone Bluetooth,Eletrônicos,252.63,1,252.63,2468.61,2023-07
+PED-0380,2023-07-09,Karina Barros,Smartphone X10,Eletrônicos,1819.65,3,5458.95,2067.71,2023-07
+PED-0344,2023-07-13,Olivia Cardoso,Tênis Esportivo,Vestuário,294.72,1,294.72,1353.21,2023-07
+PED-0398,2023-07-18,Yasmin Lopes,Calça Jeans,Vestuário,143.17,4,572.68,788.95,2023-07
+PED-0068,2023-07-21,Yasmin Lopes,Camiseta Básica,Vestuário,50.26,5,251.3,788.95,2023-07
+PED-0342,2023-07-25,Bruno Lima,Jogo de Panelas,Casa e Cozinha,322.56,2,645.12,1308.86,2023-07
+PED-0168,2023-07-27,Vitor Campos,Calça Jeans,Vestuário,135.03,5,675.15,887.44,2023-07
+PED-0359,2023-07-30,Patrícia Nogueira,Smart TV 43,Eletrônicos,2297.77,4,9191.08,1600.56,2023-07
+PED-0054,2023-08-05,Gabriela Nunes,Cadeira de Escritório,Móveis,751.6,4,3006.4,1748.66,2023-08
+PED-0445,2023-08-06,Eduarda Costa,Jogo de Panelas,Casa e Cozinha,328.95,3,986.85,1457.92,2023-08
+PED-0038,2023-08-11,Zeca do Carmo,Cafeteira Elétrica,Casa e Cozinha,174.22,4,696.88,1376.09,2023-08
+PED-0130,2023-08-17,Maria de Souza,Carregador Turbo,Eletrônicos,79.3,3,237.9,2354.91,2023-08
+PED-0095,2023-08-19,Gabriela Nunes,Camiseta Básica,Vestuário,54.55,5,272.75,1748.66,2023-08
+PED-0303,2023-08-28,Ana Souza,Fone Bluetooth,Eletrônicos,228.1,3,684.3,1390.36,2023-08
+PED-0224,2023-08-30,Lucas Pereira,Cafeteira Elétrica,Casa e Cozinha,158.18,5,790.9,1587.77,2023-08
+PED-0121,2023-08-31,Lucas Pereira,Mesa Gamer,Móveis,911.23,5,4556.15,1587.77,2023-08
+PED-0395,2023-09-02,Gabriela Nunes,Tênis Esportivo,Vestuário,311.51,5,1557.55,1748.66,2023-09
+PED-0282,2023-09-05,Tatiane Farias,Tênis Esportivo,Vestuário,286.72,1,286.72,1985.2,2023-09
+PED-0366,2023-09-15,Karina Barros,Jogo de Panelas,Casa e Cozinha,326.04,5,1630.2,2067.71,2023-09
+PED-0064,2023-09-17,Mariana Ribeiro,Smart TV 43,Eletrônicos,2418.62,5,12093.1,1475.3,2023-09
+PED-0424,2023-09-21,Tatiane Farias,Jogo de Panelas,Casa e Cozinha,334.6,4,1338.4,1985.2,2023-09
+PED-0276,2023-09-25,Renato Vieira,Livro de SQL,Livros,80.41,2,160.82,1429.41,2023-09
+PED-0040,2023-10-01,Lucas Pereira,Livro de SQL,Livros,73.7,4,294.8,1587.77,2023-10
+PED-0387,2023-10-02,Mariana Ribeiro,Jogo de Panelas,Casa e Cozinha,364.43,3,1093.29,1475.3,2023-10
+PED-0213,2023-10-03,Não Informado,Cafeteira Elétrica,Casa e Cozinha,161.49,2,322.98,1086.44,2023-10
+PED-0221,2023-10-04,Vitor Campos,Camiseta Básica,Vestuário,47.71,5,238.55,887.44,2023-10
+PED-0294,2023-10-06,Renato Vieira,Calça Jeans,Vestuário,143.28,1,143.28,1429.41,2023-10
+PED-0053,2023-10-12,Mariana Ribeiro,Calça Jeans,Vestuário,137.43,5,687.15,1475.3,2023-10
+PED-0104,2023-10-14,Lucas Pereira,Calça Jeans,Vestuário,153.15,1,153.15,1587.77,2023-10
+PED-0373,2023-10-18,Henrique Dias,Cafeteira Elétrica,Casa e Cozinha,144.15,3,432.45,1639.81,2023-10
+PED-0347,2023-10-19,Ana Souza,Liquidificador,Casa e Cozinha,189.81,5,949.05,1390.36,2023-10
+PED-0084,2023-10-22,Vitor Campos,Jogo de Panelas,Casa e Cozinha,364.15,3,1092.45,887.44,2023-10
+PED-0231,2023-10-22,Vitor Campos,Liquidificador,Casa e Cozinha,204.69,4,818.76,887.44,2023-10
+PED-0408,2023-10-24,Diego Alves,Calça Jeans,Vestuário,138.57,1,138.57,1780.57,2023-10
+PED-0123,2023-10-25,Tatiane Farias,Mesa Gamer,Móveis,846.61,5,4233.05,1985.2,2023-10
+PED-0057,2023-11-06,Ana Souza,Calça Jeans,Vestuário,152.05,3,456.15,1390.36,2023-11
+PED-0427,2023-11-18,Paulo Gomes,Smartphone X10,Eletrônicos,2011.26,5,10056.3,2468.61,2023-11
+PED-0312,2023-12-03,Paulo Gomes,Mesa Gamer,Móveis,978.63,4,3914.52,2468.61,2023-12
+PED-0402,2023-12-05,Gabriela Nunes,Fone Bluetooth,Eletrônicos,245.49,5,1227.45,1748.66,2023-12
+PED-0280,2023-12-07,Queila Freitas,Fone Bluetooth,Eletrônicos,225.74,1,225.74,1361.03,2023-12
+PED-0345,2023-12-09,Yasmin Lopes,Cadeira de Escritório,Móveis,680.71,2,1361.42,788.95,2023-12
+PED-0122,2023-12-10,Thiago Monteiro,Cafeteira Elétrica,Casa e Cozinha,159.27,3,477.81,1545.82,2023-12
+PED-0335,2023-12-21,Paulo Gomes,Smartphone X10,Eletrônicos,1803.91,1,1803.91,2468.61,2023-12
+PED-0076,2023-12-23,Queila Freitas,Tênis Esportivo,Vestuário,329.57,4,1318.28,1361.03,2023-12
+PED-0443,2023-12-24,Gabriela Nunes,Camiseta Básica,Vestuário,45.58,2,91.16,1748.66,2023-12
+PED-0045,2023-12-30,Bruno Lima,Camiseta Básica,Vestuário,45.05,5,225.25,1308.86,2023-12
+PED-0254,2023-12-30,Patrícia Nogueira,Cadeira de Escritório,Móveis,734.6,3,2203.8,1600.56,2023-12
+PED-0452,2024-01-01,Patrícia Nogueira,Livro de Python,Livros,93.23,3,279.69,1600.56,2024-01
+PED-0216,2024-01-02,Tatiane Farias,Livro de SQL,Livros,75.24,1,75.24,1985.2,2024-01
+PED-0332,2024-01-07,Rafael Moreira,Smartphone X10,Eletrônicos,1836.02,4,7344.08,1593.53,2024-01
+PED-0390,2024-01-13,Paulo Gomes,Liquidificador,Casa e Cozinha,185.68,5,928.4,2468.61,2024-01
+PED-0153,2024-01-18,Bruno Lima,Cadeira de Escritório,Móveis,759.47,2,1518.94,1308.86,2024-01
+PED-0173,2024-01-24,Nicolas Teixeira,Livro de Python,Livros,93.84,4,375.36,640.81,2024-01
+PED-0454,2024-01-27,Olivia Cardoso,Calça Jeans,Vestuário,139.21,2,278.42,1353.21,2024-01
+PED-0259,2024-02-01,Maria de Souza,Liquidificador,Casa e Cozinha,200.91,1,200.91,2354.91,2024-02
+PED-0415,2024-02-03,Ana Souza,Smartphone X10,Eletrônicos,1762.89,3,5288.67,1390.36,2024-02
+PED-0145,2024-02-05,João da Silva,Tênis Esportivo,Vestuário,324.8,3,974.4,1123.43,2024-02
+PED-0157,2024-02-15,Nicolas Teixeira,Carregador Turbo,Eletrônicos,78.8,3,236.4,640.81,2024-02
+PED-0353,2024-02-22,Não Informado,Smartphone X10,Eletrônicos,1836.74,1,1836.74,1086.44,2024-02
+PED-0171,2024-02-25,Paulo Gomes,Livro de SQL,Livros,73.16,2,146.32,2468.61,2024-02
+PED-0146,2024-02-27,Yasmin Lopes,Calça Jeans,Vestuário,137.49,3,412.47,788.95,2024-02
+PED-0305,2024-03-01,Úrsula Pinto,Cadeira de Escritório,Móveis,734.74,4,2938.96,1892.64,2024-03
+PED-0190,2024-03-06,Felipe Rocha,Smartphone X10,Eletrônicos,1899.75,1,1899.75,1368.86,2024-03
+PED-0354,2024-03-11,Ana Souza,Calça Jeans,Vestuário,136.99,2,273.98,1390.36,2024-03
+PED-0100,2024-03-14,Vitor Campos,Cafeteira Elétrica,Casa e Cozinha,155.19,1,155.19,887.44,2024-03
+PED-0329,2024-03-16,Thiago Monteiro,Liquidificador,Casa e Cozinha,185.92,1,185.92,1545.82,2024-03
+PED-0114,2024-03-17,Úrsula Pinto,Cadeira de Escritório,Móveis,659.42,1,659.42,1892.64,2024-03
+PED-0267,2024-03-18,Rafael Moreira,Fone Bluetooth,Eletrônicos,227.0,5,1135.0,1593.53,2024-03
+PED-0365,2024-03-22,Diego Alves,Livro de Python,Livros,87.18,5,435.9,1780.57,2024-03
+PED-0290,2024-03-23,Olivia Cardoso,Jogo de Panelas,Casa e Cozinha,371.81,4,1487.24,1353.21,2024-03
+PED-0376,2024-03-30,Bruno Lima,Smartphone X10,Eletrônicos,1949.03,3,5847.09,1308.86,2024-03
+PED-0275,2024-03-31,Felipe Rocha,Livro de SQL,Livros,78.52,2,157.04,1368.86,2024-03
+PED-0394,2024-04-06,Diego Alves,Liquidificador,Casa e Cozinha,191.84,1,191.84,1780.57,2024-04
+PED-0135,2024-04-09,Renato Vieira,Fone Bluetooth,Eletrônicos,252.63,3,757.89,1429.41,2024-04
+PED-0439,2024-04-10,Renato Vieira,Calça Jeans,Vestuário,148.56,2,297.12,1429.41,2024-04
+PED-0206,2024-04-16,Eduarda Costa,Smartphone X10,Eletrônicos,1718.24,3,5154.72,1457.92,2024-04
+PED-0236,2024-04-22,Diego Alves,Smart TV 43,Eletrônicos,2301.95,1,2301.95,1780.57,2024-04
+PED-0185,2024-05-01,Renato Vieira,Smart TV 43,Eletrônicos,2198.82,4,8795.28,1429.41,2024-05
+PED-0134,2024-05-05,Carla Mendes,Livro de Python,Livros,85.36,2,170.72,808.15,2024-05
+PED-0235,2024-05-06,Nicolas Teixeira,Liquidificador,Casa e Cozinha,198.55,1,198.55,640.81,2024-05
+PED-0460,2024-05-08,Diego Alves,Mesa Gamer,Móveis,886.09,1,886.09,1780.57,2024-05
+PED-0083,2024-05-12,Gabriela Nunes,Smartphone X10,Eletrônicos,1916.425,4,7665.7,1748.66,2024-05
+PED-0228,2024-05-13,Karina Barros,Smartphone X10,Eletrônicos,2015.96,5,10079.8,2067.71,2024-05
+PED-0257,2024-05-20,Yasmin Lopes,Livro de Python,Livros,91.49,4,365.96,788.95,2024-05
+PED-0003,2024-05-21,Bruno Lima,Calça Jeans,Vestuário,149.62,1,149.62,1308.86,2024-05
+PED-0047,2024-05-26,Thiago Monteiro,Jogo de Panelas,Casa e Cozinha,368.41,5,1842.05,1545.82,2024-05
+PED-0323,2024-05-31,Rafael Moreira,Livro de SQL,Livros,74.84,1,74.84,1593.53,2024-05
+PED-0227,2024-06-01,Vitor Campos,Jogo de Panelas,Casa e Cozinha,360.21,2,720.42,887.44,2024-06
+PED-0352,2024-06-02,João da Silva,Liquidificador,Casa e Cozinha,201.6,5,1008.0,1123.43,2024-06
+PED-0188,2024-06-07,João da Silva,Tênis Esportivo,Vestuário,276.87,5,1384.35,1123.43,2024-06
+PED-0339,2024-06-07,Thiago Monteiro,Carregador Turbo,Eletrônicos,74.86,2,149.72,1545.82,2024-06
+PED-0032,2024-06-08,Renato Vieira,Livro de Python,Livros,96.94,5,484.7,1429.41,2024-06
+PED-0113,2024-06-12,Queila Freitas,Carregador Turbo,Eletrônicos,81.9,1,81.9,1361.03,2024-06
+PED-0149,2024-06-16,Vitor Campos,Cafeteira Elétrica,Casa e Cozinha,164.3,5,821.5,887.44,2024-06
+PED-0364,2024-06-17,Lucas Pereira,Carregador Turbo,Eletrônicos,85.67,4,342.68,1587.77,2024-06
+PED-0201,2024-06-22,Úrsula Pinto,Carregador Turbo,Eletrônicos,72.46,5,362.3,1892.64,2024-06
+PED-0406,2024-06-24,Yasmin Lopes,Livro de Python,Livros,93.22,5,466.1,788.95,2024-06
+PED-0361,2024-06-29,Diego Alves,Fone Bluetooth,Eletrônicos,225.67,2,451.34,1780.57,2024-06
+PED-0319,2024-07-01,Isabela Martins,Cadeira de Escritório,Móveis,698.49,1,698.49,348.15,2024-07
+PED-0234,2024-07-07,Henrique Dias,Smartphone X10,Eletrônicos,1967.06,1,1967.06,1639.81,2024-07
+PED-0039,2024-07-08,Wesley Duarte,Fone Bluetooth,Eletrônicos,254.5,5,1272.5,784.54,2024-07
+PED-0396,2024-07-08,João da Silva,Cafeteira Elétrica,Casa e Cozinha,174.3,4,697.2,1123.43,2024-07
+PED-0348,2024-07-11,José dos Santos,Jogo de Panelas,Casa e Cozinha,334.37,3,1003.11,1057.09,2024-07
+PED-0055,2024-07-14,Henrique Dias,Fone Bluetooth,Eletrônicos,226.35,4,905.4,1639.81,2024-07
+PED-0091,2024-07-16,Carla Mendes,Cadeira de Escritório,Móveis,713.6,3,2140.8,808.15,2024-07
+PED-0155,2024-07-22,Olivia Cardoso,Livro de Python,Livros,86.78,2,173.56,1353.21,2024-07
+PED-0442,2024-07-25,Maria de Souza,Tênis Esportivo,Vestuário,282.01,5,1410.05,2354.91,2024-07
+PED-0368,2024-07-26,Zeca do Carmo,Cafeteira Elétrica,Casa e Cozinha,172.8,3,518.4,1376.09,2024-07
+PED-0009,2024-08-01,Gabriela Nunes,Livro de SQL,Livros,76.78,1,76.78,1748.66,2024-08
+PED-0131,2024-08-01,José dos Santos,Carregador Turbo,Eletrônicos,81.67,1,81.67,1057.09,2024-08
+PED-0167,2024-08-04,Mariana Ribeiro,Cadeira de Escritório,Móveis,655.73,5,3278.65,1475.3,2024-08
+PED-0226,2024-08-09,Renato Vieira,Mesa Gamer,Móveis,983.96,5,4919.8,1429.41,2024-08
+PED-0453,2024-08-12,Bruno Lima,Liquidificador,Casa e Cozinha,194.89,2,389.78,1308.86,2024-08
+PED-0103,2024-08-17,Lucas Pereira,Camiseta Básica,Vestuário,45.28,4,181.12,1587.77,2024-08
+PED-0300,2024-08-22,Zeca do Carmo,Cafeteira Elétrica,Casa e Cozinha,162.33,5,811.65,1376.09,2024-08
+PED-0334,2024-08-22,Mariana Ribeiro,Camiseta Básica,Vestuário,53.57,5,267.85,1475.3,2024-08
+PED-0262,2024-08-27,Queila Freitas,Liquidificador,Casa e Cozinha,172.58,2,345.16,1361.03,2024-08
+PED-0230,2024-09-02,Lucas Pereira,Cadeira de Escritório,Móveis,755.83,1,755.83,1587.77,2024-09
+PED-0248,2024-09-02,Karina Barros,Jogo de Panelas,Casa e Cozinha,354.26,4,1417.04,2067.71,2024-09
+PED-0283,2024-09-02,Maria de Souza,Jogo de Panelas,Casa e Cozinha,315.41,5,1577.05,2354.91,2024-09
+PED-0413,2024-09-25,Lucas Pereira,Jogo de Panelas,Casa e Cozinha,364.4,4,1457.6,1587.77,2024-09
+PED-0384,2024-09-29,Karina Barros,Livro de Python,Livros,88.59,3,265.77,2067.71,2024-09
+PED-0363,2024-10-05,Carla Mendes,Livro de SQL,Livros,70.38,4,281.52,808.15,2024-10
+PED-0269,2024-10-06,Diego Alves,Calça Jeans,Vestuário,135.9,5,679.5,1780.57,2024-10
+PED-0444,2024-10-07,Felipe Rocha,Cafeteira Elétrica,Casa e Cozinha,160.39,5,801.95,1368.86,2024-10
+PED-0169,2024-10-08,Diego Alves,Cafeteira Elétrica,Casa e Cozinha,162.78,5,813.9,1780.57,2024-10
+PED-0150,2024-10-12,Tatiane Farias,Jogo de Panelas,Casa e Cozinha,371.81,4,1487.24,1985.2,2024-10
+PED-0029,2024-10-15,Paulo Gomes,Liquidificador,Casa e Cozinha,187.69,3,563.07,2468.61,2024-10
+PED-0176,2024-10-16,Eduarda Costa,Livro de SQL,Livros,71.12,3,213.36,1457.92,2024-10
+PED-0399,2024-10-18,Henrique Dias,Tênis Esportivo,Vestuário,281.83,1,281.83,1639.81,2024-10
+PED-0416,2024-10-18,Carla Mendes,Jogo de Panelas,Casa e Cozinha,374.35,4,1497.4,808.15,2024-10
+PED-0028,2024-10-19,Felipe Rocha,Cadeira de Escritório,Móveis,761.54,5,3807.7,1368.86,2024-10
+PED-0106,2024-10-23,Ana Souza,Calça Jeans,Vestuário,140.27,5,701.35,1390.36,2024-10
+PED-0435,2024-10-23,João da Silva,Carregador Turbo,Eletrônicos,78.02,3,234.06,1123.43,2024-10
+PED-0119,2024-10-25,Eduarda Costa,Livro de SQL,Livros,82.23,5,411.15,1457.92,2024-10
+PED-0008,2024-10-28,Zeca do Carmo,Cadeira de Escritório,Móveis,730.8,5,3654.0,1376.09,2024-10
+PED-0393,2024-11-02,Eduarda Costa,Calça Jeans,Vestuário,129.29,2,258.58,1457.92,2024-11
+PED-0147,2024-11-03,Zeca do Carmo,Liquidificador,Casa e Cozinha,191.82,2,383.64,1376.09,2024-11
+PED-0071,2024-11-05,Renato Vieira,Livro de SQL,Livros,72.84,1,72.84,1429.41,2024-11
+PED-0314,2024-11-05,Tatiane Farias,Carregador Turbo,Eletrônicos,79.9,4,319.6,1985.2,2024-11
+PED-0179,2024-11-11,Renato Vieira,Tênis Esportivo,Vestuário,282.05,1,282.05,1429.41,2024-11
+PED-0011,2024-11-13,João da Silva,Smart TV 43,Eletrônicos,2387.64,1,2387.64,1123.43,2024-11
+PED-0422,2024-11-20,Felipe Rocha,Carregador Turbo,Eletrônicos,77.02,5,385.1,1368.86,2024-11
+PED-0080,2024-11-21,Felipe Rocha,Cafeteira Elétrica,Casa e Cozinha,173.62,1,173.62,1368.86,2024-11
+PED-0170,2024-11-21,Tatiane Farias,Liquidificador,Casa e Cozinha,195.05,1,195.05,1985.2,2024-11
+PED-0220,2024-11-21,Mariana Ribeiro,Cafeteira Elétrica,Casa e Cozinha,163.37,3,490.11,1475.3,2024-11
+PED-0426,2024-11-22,Henrique Dias,Smart TV 43,Eletrônicos,2035.71,4,8142.84,1639.81,2024-11
+PED-0151,2024-11-28,Vitor Campos,Liquidificador,Casa e Cozinha,192.37,4,769.48,887.44,2024-11
+PED-0069,2024-12-06,Nicolas Teixeira,Cadeira de Escritório,Móveis,745.23,4,2980.92,640.81,2024-12
+PED-0049,2024-12-10,Carla Mendes,Camiseta Básica,Vestuário,51.97,2,103.94,808.15,2024-12
+PED-0108,2024-12-12,Thiago Monteiro,Camiseta Básica,Vestuário,52.64,1,52.64,1545.82,2024-12
+PED-0357,2024-12-24,Nicolas Teixeira,Mesa Gamer,Móveis,964.3,1,964.3,640.81,2024-12
+PED-0156,2024-12-28,Eduarda Costa,Camiseta Básica,Vestuário,46.45,3,139.35,1457.92,2024-12

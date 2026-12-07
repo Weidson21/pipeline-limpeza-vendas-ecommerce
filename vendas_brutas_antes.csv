@@ -1,0 +1,501 @@
+id_pedido,data_venda,cliente,produto,categoria,preco_unitario,quantidade
+PED-0362,24/09/2021,  RENATO VIEIRA  ,Jogo de Panelas,casa e cozinha,345.96,5 un
+PED-0074,11-05-2021,  ZECA DO CARMO  ,Jogo de Panelas,Casa e Cozinha,"322,86",4
+PED-0375,05/12/22,Ana  Souza,Cafeteira Elétrica,CASA E COZINHA,"R$ 145,60",5 un
+PED-0156,28 de dezembro de 2024,  Eduarda Costa  ,Camiseta Básica,,"46,45",3
+PED-0105,23/05/2023,OLIVIA  CARDOSO,Camiseta Básica,Vestuario,"R$ 49,36", 1 
+PED-0395,2 set de 2023,Gabriela  Nunes,Tênis Esportivo,vestuario,"R$ 311,51", 5 
+PED-0378,25/10/2021,  José dos Santos  ,Calça Jeans,Vestuario,"R$153,44",2 un
+PED-0125,12-10-2022,  Rafael Moreira  ,Mesa Gamer,Moveis,936.79,03
+PED-0069,2024-12-06,NICOLAS TEIXEIRA,Cadeira de Escritório,Móveis,"R$745,23", 4 
+PED-0451,"Jan 24, 2023",ANA  SOUZA,Calça Jeans,vestuario,139.21,3 un
+PED-0010,06/05/2022,RENATO VIEIRA,Livro de SQL,livros,79.50, 5 
+PED-0195,ontem,sofia  araújo,Mesa Gamer,Móveis,"R$971,10",2 un
+PED-0407,04/05/22,úrsula  pinto,Carregador Turbo,Eletronicos,87.59,3 un
+PED-0085,16/08/2022,ana  souza,Mesa Gamer,MOVEIS,"R$ 925,12", 2 
+PED-0372,20230502,Renato  Vieira,Fone Bluetooth,ELETRÔNICOS,231.77, 3 
+PED-0389,5 set de 2022,  Renato Vieira  ,Tênis Esportivo,vestuario,"R$309,54",01
+PED-0449,3/5/2022,Zeca  Do Carmo,Liquidificador,casa e cozinha,"R$204,51",02
+PED-0031,07 de agosto de 2021,Henrique Dias,Livro de Python,Livros,96.38,5 un
+PED-0317,8/2/2021,  lucas pereira  ,Mesa Gamer,Moveis,843.30,5 un
+PED-0409,07/06/2021,  isabela martins  ,Camiseta Básica,Vestuário,"R$54,47", 4 
+PED-0144,2022-11-13,,Liquidificador,Casa e Cozinha,178.84,02
+PED-0383,2021-09-24,zeca do carmo,Fone Bluetooth,ELETRONICO,"R$ 267,71",4 un
+PED-0281,44199,Zeca  do Carmo,Cafeteira Elétrica,Casa & Cozinha,161.16,4
+PED-0357,24/12/2024,  nicolas teixeira  ,Mesa Gamer,moveis,"R$964,30",1
+PED-0077,2021-07-14,Karina Barros,Tênis Esportivo,Vestuário,"R$ 294,86",4 un
+PED-0203,data inválida,  diego alves  ,Jogo de Panelas,Casa e Cozinha,"R$339,92", 5 
+PED-0314,5/11/2024,  tatiane farias  ,Carregador Turbo,ELETRÔNICOS,"R$79,90",4 un
+PED-0212,18/11/2021,  karina barros  ,Cafeteira Elétrica,CASA E COZINHA,"172,36", 2 
+PED-0102,"Jan 9, 2022",Carla Mendes,Mesa Gamer,moveis,"896,04", 3 
+PED-0335,2023-12-21,paulo gomes,Smartphone X10,eletronicos ,"1803,91", 1 
+PED-0450,20220605,Bruno  Lima,Camiseta Básica,Vestuario,"R$49,30",03
+PED-0337,28 fev de 2022,sofia araújo,Liquidificador,casa e cozinha,"R$191,50",5 un
+PED-0441,2022-10-11,  MARIANA RIBEIRO  ,Liquidificador,CASA E COZINHA,"193,24",2 un
+PED-0174,"Mar 6, 2022",Sofia Araújo,Livro de Python,livros,"95,51",05
+PED-0003,2024-05-21,  BRUNO LIMA  ,Calça Jeans,VESTUARIO,"R$ 149,62",1 un
+PED-0334,2024-08-22,  MARIANA RIBEIRO  ,Camiseta Básica,Vestuário,53.57,5
+PED-0410,21/08/2022,ana  souza,Mesa Gamer,MOVEIS,"925,94", 4 
+PED-0071,2024-11-05,Renato Vieira,Livro de SQL,Livros,72.84,1
+PED-0210,31/02/2023,Paulo  Gomes,Tênis Esportivo,vestuario,"R$ 296,19",1 un
+PED-0064,17/09/2023,Mariana  Ribeiro,Smart TV 43,eletronicos ,"R$ 2.418,62",5
+PED-0385,15/2/2022,FELIPE ROCHA,Liquidificador,Casa e Cozinha,"208,11",-1
+PED-0094,29/11/2021,wesley  duarte,Cafeteira Elétrica,casa e cozinha,"155,96",04
+PED-0023,??,eduarda costa,Livro de Python,Livro,, 3 
+PED-0186,2021-01-29,Bruno  Lima,Smartphone X10,ELETRONICO,1933.10,01
+PED-0034,2023-05-11,ZECA  DO CARMO,Tênis Esportivo,,273.64,04
+PED-0078,3/5/2021,  RAFAEL MOREIRA  ,Livro de Python,Livro,"R$ 83,25",3 un
+PED-0001,18/07/2022,EDUARDA  COSTA,Cadeira de Escritório,moveis,"R$ 645,49", 5 
+PED-0012,26 mai de 2021,  BRUNO LIMA  ,Cafeteira Elétrica,Casa & Cozinha,"R$150,95",05
+PED-0416,18 out de 2024,Carla Mendes,Jogo de Panelas,Casa e Cozinha,"374,35", 4 
+PED-0023,??,eduarda costa,Livro de Python,Livro,, 3 
+PED-0073,24/12/2021,  PATRÍCIA NOGUEIRA  ,Carregador Turbo,Eletronicos,, 3 
+PED-0183,25/07/2021,  Diego Alves  ,Livro de SQL,livros,"R$ 70,66",2 un
+PED-0132,2022-11-07,Yasmin  Lopes,Liquidificador,Casa e Cozinha,"R$199,54",4 un
+PED-0411,44467,João Da Silva,Liquidificador,Casa e Cozinha,"182,46",04
+PED-0194,22/09/2022,  Queila Freitas  ,Cadeira de Escritório,moveis,"R$ 682,58", 1 
+PED-0056,21-08-2022,  Isabela Martins  ,Liquidificador,Casa & Cozinha,"R$206,33", 1 
+PED-0149,45459,VITOR  CAMPOS,Cafeteira Elétrica,,"164,30",5
+PED-0019,2023-01-27,Olivia  Cardoso,Fone Bluetooth,ELETRÔNICOS,,5
+PED-0205,26/04/2021,,Liquidificador,casa e cozinha,"172,35",2 un
+PED-0079,12/03/2022,  PAULO GOMES  ,Fone Bluetooth,Eletronicos,253.79,5
+PED-0145,2024-02-05,joão da silva,Tênis Esportivo,Vestuario,324.80,3 un
+PED-0263,"Jan 7, 2024",Renato  Vieira,Livro de SQL,livros,,-3
+PED-0324,11/09/2022,Henrique Dias,Jogo de Panelas,CASA E COZINHA,"R$324,36",-1
+PED-0060,26 mar de 2023,  PATRÍCIA NOGUEIRA  ,Calça Jeans,Vestuario,"R$ 143,35",5 un
+PED-0080,2024-11-21,  Felipe Rocha  ,Cafeteira Elétrica,casa e cozinha,173.62,1
+PED-0040,01/10/2023,Lucas  Pereira,Livro de SQL,LIVROS,73.70,4 un
+PED-0452,20240101,  PATRÍCIA NOGUEIRA  ,Livro de Python,LIVROS,"R$93,23",03
+PED-0047,26/5/2024,  Thiago Monteiro  ,Jogo de Panelas,Casa & Cozinha,"R$ 368,41",5
+PED-0239,25/11/2021,  Paulo Gomes  ,Mesa Gamer,,"R$ 883,66",05
+PED-0392,19-07-2021,FELIPE ROCHA,Camiseta Básica,vestuario,"R$53,10", 4 
+PED-0353,22 de fevereiro de 2024,,Smartphone X10,Eletrônicos,"1836,74",1 un
+PED-0342,"Jul 25, 2023",bruno  lima,Jogo de Panelas,Casa e Cozinha,"R$ 322,56", 2 
+PED-0278,44277,Eduarda Costa,Carregador Turbo,ELETRÔNICOS,"81,97", 1 
+PED-0291,28 mar de 2022,  Henrique Dias  ,Tênis Esportivo,,"R$307,92",3 un
+PED-0318,22/10/2022,QUEILA FREITAS,Calça Jeans,Vestuário,"R$ 137,38", 1 
+PED-0305,01-03-2024,  Úrsula Pinto  ,Cadeira de Escritório,Móveis,"734,74",4 un
+PED-0269,6 out de 2024,DIEGO ALVES,Calça Jeans,VESTUARIO,"R$135,90",5 un
+PED-0070,20211113,Úrsula  Pinto,Cafeteira Elétrica,Casa e Cozinha,"R$167,65",04
+PED-0456,2021-06-22,Felipe  Rocha,Livro de Python,livros,85.98,02
+PED-0457,29/5/2023,Eduarda Costa,Smartphone X10,eletronicos ,1862.30,04
+PED-0155,2024-07-22,Olivia  Cardoso,Livro de Python,Livro,"86,78",2
+PED-0083,12/05/2024,gabriela nunes,Smartphone X10,Eletrônicos,, 4 
+PED-0046,2021-04-16,PATRÍCIA  NOGUEIRA,Liquidificador,Casa e Cozinha,"183,85",1
+PED-0173,24/01/2024,  nicolas teixeira  ,Livro de Python,LIVROS,"R$ 93,84",4
+PED-0322,05/01/22,queila  freitas,Fone Bluetooth,Eletronicos,"233,25", 3 
+PED-0091,16 jul de 2024,  Carla Mendes  ,Cadeira de Escritório,moveis,"R$713,60", 3 
+PED-0181,15 mai de 2023,Paulo Gomes,Calça Jeans,VESTUARIO,"148,77",02
+PED-0415,03/02/2024,  ana souza  ,Smartphone X10,ELETRÔNICOS,"R$1762,89",3
+PED-0313,2021-09-03,, Livro de Python ,Livro,"R$85,87",03
+PED-0279,"Mar 26, 2022",thiago  monteiro,Livro de SQL,LIVROS,"R$ 74,63",02
+PED-0382,1 ago de 2021,  Lucas Pereira  ,Tênis Esportivo,Vestuário,"-R$275,77",5
+PED-0258,26/11/2021,,Jogo de Panelas,Casa e Cozinha,"333,40",5 un
+PED-0363,05 de outubro de 2024,Carla  Mendes,Livro de SQL,Livro,"70,38",04
+PED-0325,2022-06-27,  Sofia Araújo  ,Calça Jeans,vestuario,"130,28",4
+PED-0432,31/02/2023,Vitor  Campos,Cadeira de Escritório,moveis,"R$ 681,34",02
+PED-0348,11/07/24,josé dos santos,Jogo de Panelas,casa e cozinha,"334,37",3
+PED-0087,09/06/2022,THIAGO MONTEIRO,Smart TV 43,ELETRONICO,2024.31,5 un
+PED-0076,2023-12-23,QUEILA  FREITAS,Tênis Esportivo,vestuario,"R$329,57", 4 
+PED-0439,10/04/2024,Renato Vieira,Calça Jeans,Vestuario,"R$148,56",2 un
+PED-0016,N/A,Yasmin Lopes,Carregador Turbo,ELETRÔNICOS,"R$ 74,94",2
+PED-0250,16/03/2023,José Dos Santos,Smart TV 43,eletronicos ,"R$ 2.032,20",04
+PED-0434,29 de outubro de 2021,  Diego Alves  ,Liquidificador,Casa e Cozinha,"R$ 190,33",1
+PED-0020,08 de agosto de 2021,eduarda  costa,Carregador Turbo,Eletronicos,"76,14", 1 
+PED-0323,31/05/2024,  Rafael Moreira  ,Livro de SQL,Livro,,1
+PED-0333,05/08/2022,  WESLEY DUARTE  ,Camiseta Básica,,"46,61",3
+PED-0057,2023-11-06,Ana  Souza,Calça Jeans,vestuario,152.05, 3 
+PED-0302,14 de janeiro de 2023,Queila Freitas,Liquidificador,casa e cozinha,"R$ 200,57",2
+PED-0230,02/09/2024,  Lucas Pereira  ,Cadeira de Escritório,MOVEIS,755.83,1
+PED-0332,07/01/2024,Rafael  Moreira,Smartphone X10,eletrônicos,"R$ 1.836,02",4
+PED-0133,2022-08-28,  henrique dias  ,Mesa Gamer,MOVEIS,831.04,05
+PED-0138,"Apr 2, 2022",  Zeca Do Carmo  ,Jogo de Panelas,Casa & Cozinha,"R$323,82",4 un
+PED-0424,2023-09-21,TATIANE FARIAS,Jogo de Panelas,casa e cozinha,"R$ 334,60",4
+PED-0336,data inválida,Eduarda  Costa,Livro de SQL,livros,"R$82,25",4 un
+PED-0026,2023-06-09,  MARIA DE SOUZA  ,Smartphone X10,Eletrônicos,"R$ 1.751,10",05
+PED-0068,2023-07-21,Yasmin  Lopes,Camiseta Básica,vestuario,"50,26",5
+PED-0282,05 de setembro de 2023,Tatiane  Farias,Tênis Esportivo,vestuario,,1
+PED-0248,2 set de 2024,KARINA BARROS,Jogo de Panelas,Casa & Cozinha,"354,26",04
+PED-0238,2021-10-08,  RENATO VIEIRA  ,Cafeteira Elétrica,casa e cozinha,"163,28",5 un
+PED-0118,26 jun de 2022,  ZECA DO CARMO  ,Tênis Esportivo,VESTUARIO,"R$ 277,94",4 un
+PED-0043,2021-07-10,Mariana  Ribeiro,Liquidificador,CASA E COZINHA,"201,03",3 un
+PED-0221,"Oct 4, 2023",vitor campos,Camiseta Básica,VESTUARIO,47.71,05
+PED-0177,10 de julho de 2021,Olivia Cardoso,Calça Jeans,Vestuario,142.19,3 un
+PED-0321,31/01/22,henrique  dias,Jogo de Panelas,Casa e Cozinha,"341,88", 4 
+PED-0154,2022-11-11,YASMIN  LOPES,Cadeira de Escritório,Móveis,"R$ 755,41", 3 
+PED-0232,05 de janeiro de 2022,  paulo gomes  ,Carregador Turbo,,"R$76,97", 5 
+PED-0228,2024-05-13,KARINA  BARROS,Smartphone X10,ELETRONICO,"R$ 2.015,96",05
+PED-0418,"Oct 13, 2021",  thiago monteiro  ,Mesa Gamer,MOVEIS,971.25,
+PED-0204,22/12/2021,Sofia  Araújo, Calça Jeans ,vestuario,"R$152,08",04
+PED-0127,2021-07-25,wesley duarte,Cadeira de Escritório,moveis,662.50,4 un
+PED-0330,2022-10-19,Úrsula Pinto,Calça Jeans,Vestuario,135.66,01
+PED-0032,"Jun 8, 2024",Renato Vieira,Livro de Python,LIVROS,"96,94",05
+PED-0114,2024-03-17,Úrsula  Pinto,Cadeira de Escritório,Moveis,"R$ 659,42", 1 
+PED-0134,20240505,carla mendes,Livro de Python,livros,"R$85,36", 2 
+PED-0272,17/03/21,Rafael  Moreira,Livro de Python,livros,"91,52",2
+PED-0141,2023-04-27,bruno  lima,Cadeira de Escritório,Móveis,702.87, 5 
+PED-0058,data inválida,Sofia Araújo,Liquidificador,Casa & Cozinha,"R$206,34",04
+PED-0193,sem data,gabriela nunes, Liquidificador ,casa e cozinha,"R$ 184,90",
+PED-0025,20220725,Zeca  do Carmo,Smart TV 43,Eletrônicos,"2154,35",2 un
+PED-0018,07-09-2022,TATIANE FARIAS,Carregador Turbo,Eletrônicos,"R$82,64",5 un
+PED-0266,27/03/2022,Mariana  Ribeiro,Liquidificador,CASA E COZINHA,"R$ 176,85",05
+PED-0067,25 de novembro de 2022,olivia cardoso,Livro de Python,Livro,"86,22",1
+PED-0209,17/10/2022,  Renato Vieira  , Smart TV 43 ,eletronicos ,"2131,63",1
+PED-0364,2024-06-17,  lucas pereira  ,Carregador Turbo,ELETRONICO,85.67,4 un
+PED-0095,45157,  Gabriela Nunes  ,Camiseta Básica,Vestuario,"R$54,55",5 un
+PED-0254,2023-12-30,PATRÍCIA  NOGUEIRA,Cadeira de Escritório,Móveis,"R$734,60",03
+PED-0267,18/3/2024,  RAFAEL MOREIRA  ,Fone Bluetooth,eletronicos ,227.00,05
+PED-0024,2022-05-24,Maria de Souza,Livro de Python,Livro,"R$92,95",-2
+PED-0223,"Feb 16, 2022",  HENRIQUE DIAS  ,Carregador Turbo,ELETRONICO,"R$ 74,99", 1 
+PED-0262,27/08/2024,QUEILA FREITAS,Liquidificador,Casa e Cozinha,"R$172,58", 2 
+PED-0427,18/11/2023,Paulo Gomes,Smartphone X10,Eletrônicos,"R$2011,26",05
+PED-0006,20230322,Úrsula Pinto,Smart TV 43,Eletronicos,2267.36,05
+PED-0117,24-09-2022,Carla Mendes,Jogo de Panelas,Casa e Cozinha,347.58,3
+PED-0046,2021-04-16,  PATRÍCIA NOGUEIRA  ,Liquidificador,Casa e Cozinha,"183,85",1
+PED-0017,07/04/2023,RENATO  VIEIRA,Cadeira de Escritório,MOVEIS,"R$750,55", 3 
+PED-0344,13/07/2023,olivia cardoso,Tênis Esportivo,vestuario,"R$ 294,72", 1 
+PED-0358,09-07-2021,ana souza,Livro de Python,LIVROS,"R$84,54",01
+PED-0004,2021-07-26,Olivia Cardoso,Fone Bluetooth,Eletronicos,"R$ 267,66",05
+PED-0219,26 de julho de 2021,  Patrícia Nogueira  ,Fone Bluetooth,ELETRÔNICOS,"R$ 253,03",02
+PED-0406,20240624,Yasmin Lopes,Livro de Python,Livros,"R$93,22",05
+PED-0061,sem data,  ÚRSULA PINTO  ,Smart TV 43,Eletrônicos,"-R$ 2.307,53", 3 
+PED-0111,??,Carla Mendes,Livro de SQL,livros,"R$76,02",4
+PED-0319,1 jul de 2024,isabela  martins,Cadeira de Escritório,,698.49,1
+PED-0429,data inválida,RENATO  VIEIRA,Jogo de Panelas,Casa & Cozinha,"R$330,10",4
+PED-0030,N/A,  Patrícia Nogueira  ,Carregador Turbo,eletronicos ,72.30,4
+PED-0438,17-11-2021,Mariana  Ribeiro,Liquidificador,CASA E COZINHA,"R$ 192,26",5 un
+PED-0087,09/06/2022,Thiago Monteiro,Smart TV 43,ELETRONICO,2024.31,5 un
+PED-0027,N/A,KARINA  BARROS,Calça Jeans,Vestuario,"137,98", 5 
+PED-0008,20241028,Zeca Do Carmo,Cadeira de Escritório,Móveis,"730,80",5
+PED-0454,27 de janeiro de 2024,OLIVIA  CARDOSO,Calça Jeans,vestuario,,2 un
+PED-0109,13/05/21,joão  da silva,Cadeira de Escritório,moveis,"R$678,54",01
+PED-0038,11 ago de 2023,ZECA DO CARMO,Cafeteira Elétrica,Casa e Cozinha,174.22,04
+PED-0158,13/5/2022,felipe rocha,Mesa Gamer,moveis,972.10, 3 
+PED-0428,05/07/2021,yasmin lopes,Cadeira de Escritório,moveis,"R$ 679,12",1
+PED-0119,25/10/2024,  Eduarda Costa  ,Livro de SQL,LIVROS,"R$82,23",5
+PED-0115,28/11/2022,Karina  Barros,Liquidificador,Casa & Cozinha,"188,55",5 un
+PED-0176,2024-10-16,Eduarda  Costa,Livro de SQL,Livros,"71,12", 3 
+PED-0374,sem data,ZECA  DO CARMO,Mesa Gamer,Moveis,"R$ 824,32",5 un
+PED-0182,20/10/2021,,Cadeira de Escritório,moveis,"R$768,90", 4 
+PED-0145,2024-02-05,  João Da Silva  ,Tênis Esportivo,Vestuario,324.80,3 un
+PED-0370,05/03/2021,Wesley  Duarte,Fone Bluetooth,ELETRÔNICOS,"R$267,96", 4 
+PED-0391,28/05/2021,  EDUARDA COSTA  ,Mesa Gamer,moveis,"R$914,18",1
+PED-0196,2022-10-31,isabela martins,Livro de Python,livros,87.98,4
+PED-0405,14 de janeiro de 2022,LUCAS  PEREIRA,Livro de SQL,LIVROS,"77,94",04
+PED-0276,25 de setembro de 2023,  renato vieira  ,Livro de SQL,LIVROS,"R$80,41",2
+PED-0455,20/11/2021,wesley  duarte,Cafeteira Elétrica,CASA E COZINHA,"R$146,54",3 un
+PED-0142,10/02/2023,  rafael moreira  ,Tênis Esportivo,Vestuario,278.86,04
+PED-0366,2023-09-15,  Karina Barros  ,Jogo de Panelas,casa e cozinha,"R$ 326,04",5
+PED-0068,2023-07-21,Yasmin  Lopes,Camiseta Básica,vestuario,"50,26",5
+PED-0211,2021-06-01,RENATO  VIEIRA,Camiseta Básica,VESTUARIO,54.41,01
+PED-0169,08/10/2024,DIEGO ALVES,Cafeteira Elétrica,Casa & Cozinha,"R$162,78",05
+PED-0221,"Oct 4, 2023",vitor campos,Camiseta Básica,VESTUARIO,47.71,05
+PED-0376,30/03/2024,Bruno  Lima,Smartphone X10,Eletrônicos,"R$ 1.949,03",3 un
+PED-0401,29/07/2022,Patrícia Nogueira,Mesa Gamer,MOVEIS,"R$912,26",05
+PED-0273,22 jan de 2021,patrícia  nogueira,Tênis Esportivo,vestuario,291.73, 3 
+PED-0110,2021-02-23,sofia  araújo,Smart TV 43,ELETRONICO,2326.71, 5 
+PED-0249,32/13/2024,RAFAEL MOREIRA,Smartphone X10,eletronicos ,1839.62,01
+PED-0146,20240227,Yasmin  Lopes,Calça Jeans,Vestuario,"R$137,49",03
+PED-0093,2022-03-15,zeca do carmo,Calça Jeans,Vestuário,"R$ 134,55",03
+PED-0153,18/01/24,Bruno Lima,Cadeira de Escritório,Moveis,"759,47", 2 
+PED-0368,26 de julho de 2024,  zeca do carmo  ,Cafeteira Elétrica,Casa & Cozinha,"172,80",3 un
+PED-0022,27/1/2023,eduarda  costa,Jogo de Panelas,Casa e Cozinha,"R$317,43",2 un
+PED-0084,22/10/23,  VITOR CAMPOS  ,Jogo de Panelas,Casa e Cozinha,"R$ 364,15", 3 
+PED-0246,05/12/2021,  Paulo Gomes  ,Livro de SQL,Livro,"R$74,84", 1 
+PED-0166,"Feb 16, 2021",úrsula  pinto,Livro de Python,livros,93.69, 4 
+PED-0164,01/06/2023,  diego alves  ,Livro de Python,livros,"R$ 86,87", 4 
+PED-0200,11/11/2022,Olivia  Cardoso,Livro de Python,Livro,"R$83,23", 2 
+PED-0229,1 abr de 2022,Úrsula  Pinto,Calça Jeans,vestuario,146.24,02
+PED-0075,2023-04-03,Diego Alves,Smartphone X10,eletrônicos,"2089,35",5 un
+PED-0163,7 jan de 2023,MARIA DE SOUZA,Jogo de Panelas,CASA E COZINHA,"R$ 317,48", 5 
+PED-0359,2023-07-30,  PATRÍCIA NOGUEIRA  ,Smart TV 43,ELETRÔNICOS,"2297,77",4
+PED-0251,10/04/21,Nicolas  Teixeira,Liquidificador,casa e cozinha,"R$171,07",1 un
+PED-0120,14 de novembro de 2022,  queila freitas  ,Smartphone X10,ELETRONICO,"1724,70", 5 
+PED-0311,28 de fevereiro de 2023,OLIVIA CARDOSO,Livro de Python,livros,"93,76",3
+PED-0300,22/08/24,Zeca  Do Carmo,Cafeteira Elétrica,Casa & Cozinha,162.33,05
+PED-0256,2023-02-21,Maria  De Souza,Mesa Gamer,moveis,929.51,2 un
+PED-0355,18-11-2022,JOSÉ  DOS SANTOS,Livro de SQL,LIVROS,"R$ 75,45",2 un
+PED-0400,24/10/2021,  Thiago Monteiro  ,Smartphone X10,eletronicos ,"2048,28",2
+PED-0226,2024-08-09,  Renato Vieira  ,Mesa Gamer,Moveis,"R$ 983,96",5 un
+PED-0354,11/3/2024,  ana souza  ,Calça Jeans,Vestuario,"R$ 136,99", 2 
+PED-0235,06/05/24,  nicolas teixeira  ,Liquidificador,casa e cozinha,198.55,01
+PED-0383,2021-09-24,zeca do carmo,Fone Bluetooth,ELETRONICO,"R$ 267,71",4 un
+PED-0275,31/03/24,  Felipe Rocha  ,Livro de SQL,Livros,78.52,2 un
+PED-0037,32/13/2024,HENRIQUE DIAS,Smartphone X10,Eletrônicos,"R$1994,52",2
+PED-0197,02-03-2022,OLIVIA CARDOSO,Jogo de Panelas,Casa e Cozinha,"339,98",02
+PED-0140,21 de março de 2022,Zeca Do Carmo,Liquidificador,CASA E COZINHA,"179,81",02
+PED-0365,22/03/2024,  DIEGO ALVES  ,Livro de Python,LIVROS,87.18,05
+PED-0245,25-05-2022,Vitor Campos,Tênis Esportivo,Vestuário,, 2 
+PED-0440,10/11/2024,joão da silva,Cafeteira Elétrica,Casa & Cozinha,146.63,-3
+PED-0287,N/A,joão  da silva,Smartphone X10,eletrônicos,"R$1786,55", 1 
+PED-0060,26 mar de 2023,  Patrícia Nogueira  ,Calça Jeans,Vestuario,"R$ 143,35",5 un
+PED-0112,2021-11-10,  felipe rocha  ,Livro de SQL,LIVROS,"69,27",2 un
+PED-0090,ontem,QUEILA FREITAS,Liquidificador,casa e cozinha,"174,84",4 un
+PED-0437,20220913,  felipe rocha  ,Carregador Turbo,Eletrônicos,80.81, 5 
+PED-0007,06 de julho de 2021,patrícia  nogueira,Carregador Turbo,ELETRONICO,80.05,5
+PED-0361,29/06/24,Diego  Alves,Fone Bluetooth,eletronicos ,"R$225,67",2 un
+PED-0347,19/10/23,Ana Souza,Liquidificador,Casa & Cozinha,"R$ 189,81",05
+PED-0339,7/6/2024,thiago  monteiro,Carregador Turbo,Eletronicos,74.86, 2 
+PED-0159,??,  úrsula pinto  ,Livro de Python,Livro,82.29, 3 
+PED-0151,28/11/2024,VITOR  CAMPOS,Liquidificador,Casa e Cozinha,192.37,4
+PED-0178,25/09/21,PAULO GOMES,Calça Jeans,Vestuario,,2
+PED-0394,06/04/2024,Diego Alves, Liquidificador ,Casa e Cozinha,,1 un
+PED-0185,01/05/2024,  Renato Vieira  ,Smart TV 43,ELETRÔNICOS,"R$2198,82",4
+PED-0450,20220605,Bruno  Lima,Camiseta Básica,Vestuario,"R$49,30",03
+PED-0011,13/11/2024,  João Da Silva  ,Smart TV 43,eletrônicos,"2387,64",01
+PED-0381,13-03-2023,vitor  campos,Camiseta Básica,vestuario,"R$ 51,44",1
+PED-0104,14 out de 2023,Lucas Pereira,Calça Jeans,vestuario,"153,15",1 un
+PED-0082,27 jun de 2023,  Paulo Gomes  ,Cadeira de Escritório,MOVEIS,"641,33",5 un
+PED-0039,08/07/2024,WESLEY  DUARTE,Fone Bluetooth,ELETRONICO,"R$ 254,50",5
+PED-0315,31/01/2022,  mariana ribeiro  ,Livro de Python,Livro,96.94,2 un
+PED-0168,27/07/2023,Vitor  Campos,Calça Jeans,Vestuário,135.03,5 un
+PED-0092,2021-06-23,  Mariana Ribeiro  ,Carregador Turbo,eletronicos ,"R$ 81,42",4
+PED-0297,27-07-2022,sofia araújo,Calça Jeans,Vestuario,"R$149,81",02
+PED-0174,"Mar 6, 2022",Sofia Araújo,Livro de Python,livros,"95,51",05
+PED-0199,01/04/2022,JOSÉ  DOS SANTOS,Livro de SQL,Livros,, 1 
+PED-0298,2021-12-28,  Eduarda Costa  ,Liquidificador,Casa e Cozinha,"R$201,51",1 un
+PED-0417,2021-01-25,Lucas  Pereira,Calça Jeans,Vestuario,136.71, 4 
+PED-0147,2024-11-03,  Zeca do Carmo  ,Liquidificador,casa e cozinha,191.82,2
+PED-0393,2/11/2024,eduarda costa,Calça Jeans,Vestuário,129.29,02
+PED-0148,??,Bruno Lima,Jogo de Panelas,casa e cozinha,,5
+PED-0448,45030,  VITOR CAMPOS  ,Livro de SQL,livros,"R$ 68,36",5 un
+PED-0288,11/4/2023,,Calça Jeans,VESTUARIO,"144,65",3 un
+PED-0124,03/12/22,Vitor  Campos,Liquidificador,CASA E COZINHA,"R$205,55",03
+PED-0369,N/A,Ana Souza,Tênis Esportivo,Vestuário,,5 un
+PED-0097,31/02/2023,Bruno Lima,Livro de SQL,livros,,1 un
+PED-0144,2022-11-13,,Liquidificador,Casa e Cozinha,178.84,02
+PED-0240,3 jun de 2021,  diego alves  ,Fone Bluetooth,ELETRONICO,"-R$263,87",1 un
+PED-0443,24-12-2023,GABRIELA  NUNES,Camiseta Básica,VESTUARIO,"45,58",2 un
+PED-0098,2021-03-20,josé  dos santos,Livro de Python,Livros,, 2 
+PED-0408,24/10/23,  Diego Alves  ,Calça Jeans,Vestuário,138.57,01
+PED-0123,25 de outubro de 2023,TATIANE  FARIAS,Mesa Gamer,MOVEIS,846.61,05
+PED-0184,"Feb 24, 2021",vitor  campos,Livro de Python,Livro,"R$ 97,83",2
+PED-0203,data inválida,  diego alves  ,Jogo de Panelas,Casa e Cozinha,"R$339,92", 5 
+PED-0247,2023-07-05,PAULO GOMES,Fone Bluetooth,ELETRÔNICOS,,1 un
+PED-0306,2021-10-07,  Paulo Gomes  ,Smartphone X10,Eletronicos,"R$ 1.709,95", 5 
+PED-0299,17-07-2021,Karina  Barros,Liquidificador,CASA E COZINHA,,01
+PED-0352,02/06/2024,JOÃO DA SILVA, Liquidificador ,Casa e Cozinha,"R$201,60", 5 
+PED-0387,02-10-2023,MARIANA  RIBEIRO,Jogo de Panelas,Casa & Cozinha,"364,43", 3 
+PED-0396,"Jul 8, 2024",JOÃO  DA SILVA,Cafeteira Elétrica,Casa e Cozinha,"R$174,30",04
+PED-0285,ontem,Gabriela  Nunes,Mesa Gamer,Móveis,"R$ 851,26", 1 
+PED-0126,2021-06-11,Olivia Cardoso,Camiseta Básica,VESTUARIO,"R$45,33",02
+PED-0303,28/08/23,ANA SOUZA,Fone Bluetooth,eletronicos ,228.10,3 un
+PED-0224,30/8/2023,Lucas  Pereira,Cafeteira Elétrica,Casa e Cozinha,"R$158,18",05
+PED-0419,29/04/2023,olivia cardoso,Cadeira de Escritório,Moveis,"-757,91", 5 
+PED-0220,2024-11-21,Mariana  Ribeiro,Cafeteira Elétrica,CASA E COZINHA,"R$ 163,37",3 un
+PED-0130,2023-08-17,maria  de souza,Carregador Turbo,eletrônicos,,03
+PED-0421,17/5/2021,  Lucas Pereira  ,Liquidificador,Casa e Cozinha,"R$ 208,67",3
+PED-0290,2024-03-23,Olivia Cardoso,Jogo de Panelas,Casa & Cozinha,"R$ 371,81",4
+PED-0445,06/08/2023,  Eduarda Costa  ,Jogo de Panelas,Casa e Cozinha,328.95,03
+PED-0377,30 de janeiro de 2021,thiago  monteiro,Camiseta Básica,VESTUARIO,"R$53,47",4
+PED-0292,01-01-2022,Lucas Pereira,Fone Bluetooth,eletrônicos,"R$252,63",2 un
+PED-0356,26/12/2022,  EDUARDA COSTA  ,Livro de Python,livros,97.38,2 un
+PED-0295,08-03-2021,  mariana ribeiro  ,Liquidificador,Casa & Cozinha,"R$ 206,60", 1 
+PED-0397,19 de agosto de 2021,  Vitor Campos  ,Camiseta Básica,Vestuário,"-45,44",3 un
+PED-0341,31/02/2023,  Patrícia Nogueira  ,Livro de Python,Livros,84.59,3
+PED-0113,12/06/24,queila freitas,Carregador Turbo,ELETRÔNICOS,"R$ 81,90",1 un
+PED-0180,2022-04-25,CARLA MENDES,Mesa Gamer,moveis,935.80,
+PED-0308,21/05/2021,João  da Silva,Tênis Esportivo,Vestuario,"R$ 281,19",2
+PED-0433,08/04/2023,  José dos Santos  ,Calça Jeans,VESTUARIO,131.51, 3 
+PED-0256,2023-02-21,Maria  De Souza,Mesa Gamer,moveis,929.51,2 un
+PED-0222,14 de abril de 2023,Zeca Do Carmo,Liquidificador,CASA E COZINHA,178.94,2
+PED-0423,09/12/21,  Patrícia Nogueira  ,Livro de Python,Livros,"82,61",
+PED-0234,07 de julho de 2024,  Henrique Dias  ,Smartphone X10,ELETRÔNICOS,"R$ 1.967,06",1 un
+PED-0312,03/12/2023,  paulo gomes  ,Mesa Gamer,moveis,"R$978,63",04
+PED-0165,2021-10-18,karina  barros,Fone Bluetooth,ELETRONICO,230.71,3
+PED-0137,??,  Nicolas Teixeira  ,Livro de Python,Livro,"R$83,35", 3 
+PED-0198,11 abr de 2021,isabela martins,Calça Jeans,vestuario,"R$ 137,00",2
+PED-0259,2024-02-01,maria de souza,Liquidificador,casa e cozinha,200.91,01
+PED-0233,30/06/2021,  Nicolas Teixeira  ,Livro de Python,Livros,"94,64",01
+PED-0116,02-07-2022,  Eduarda Costa  ,Smart TV 43,eletrônicos,"2184,25", 2 
+PED-0121,"Aug 31, 2023",  LUCAS PEREIRA  ,Mesa Gamer,Móveis,"911,23",5
+PED-0350,"May 26, 2023",carla mendes,Livro de SQL,Livro,"R$68,42",5
+PED-0225,7 abr de 2022,ISABELA  MARTINS, Livro de SQL ,livros,"R$ 70,73",2 un
+PED-0403,ontem,  PAULO GOMES  ,Cafeteira Elétrica,Casa e Cozinha,"R$172,64",1
+PED-0398,18/07/2023,yasmin lopes,Calça Jeans,Vestuário,"R$143,17",4 un
+PED-0128,44318,carla  mendes,Calça Jeans,Vestuário,"R$133,90",04
+PED-0286,2021-05-12,LUCAS  PEREIRA,Cafeteira Elétrica,CASA E COZINHA,"R$ 157,83", 2 
+PED-0412,sem data,wesley duarte,Mesa Gamer,MOVEIS,906.26,03
+PED-0108,12-12-2024,Thiago Monteiro,Camiseta Básica,Vestuario,52.64,1 un
+PED-0371,05/05/2023,patrícia nogueira,Livro de SQL,,81.26,04
+PED-0326,18 de março de 2021,  SOFIA ARAÚJO  ,Cafeteira Elétrica,Casa & Cozinha,"R$ 164,45",2
+PED-0134,20240505,Carla Mendes,Livro de Python,livros,"R$85,36", 2 
+PED-0453,2024-08-12,  BRUNO LIMA  ,Liquidificador,CASA E COZINHA,"R$ 194,89",2
+PED-0045,30/12/2023,Bruno  Lima,Camiseta Básica,Vestuario,"R$ 45,05", 5 
+PED-0155,2024-07-22,Olivia  Cardoso,Livro de Python,Livro,"86,78",2
+PED-0066,27/09/2021,João da Silva,Cafeteira Elétrica,CASA E COZINHA,"155,58", 2 
+PED-0284,2022-02-22,  maria de souza  ,Cadeira de Escritório,MOVEIS,685.55,2
+PED-0086,28 de setembro de 2022,henrique dias,Jogo de Panelas,casa e cozinha,"320,41",03
+PED-0243,45049,Paulo Gomes,Livro de SQL,Livros,"R$69,80",4
+PED-0187,11/06/21,gabriela  nunes,Camiseta Básica,Vestuário,45.74,2
+PED-0384,29 de setembro de 2024,  KARINA BARROS  ,Livro de Python,LIVROS,"88,59",3
+PED-0160,data inválida,  joão da silva  ,Livro de SQL,LIVROS,79.75,5 un
+PED-0013,14/04/2023,  Diego Alves  ,Livro de Python,Livros,"R$ 89,41",1 un
+PED-0036,20211005,  Felipe Rocha  ,Fone Bluetooth,ELETRONICO,257.03, 3 
+PED-0029,15/10/2024,paulo  gomes,Liquidificador,CASA E COZINHA,"R$187,69",03
+PED-0171,25-02-2024,  Paulo Gomes  ,Livro de SQL,livros,"R$ 73,16",2 un
+PED-0143,2022-02-21,Carla Mendes,Tênis Esportivo,Vestuário,"R$ 284,48",01
+PED-0399,45583,Henrique Dias,Tênis Esportivo,vestuario,"R$281,83", 1 
+PED-0343,09-08-2022,NICOLAS  TEIXEIRA,Camiseta Básica,Vestuario,"R$ 52,63",02
+PED-0222,14 de abril de 2023,Zeca Do Carmo,Liquidificador,CASA E COZINHA,178.94,2
+PED-0096,31/01/23,  DIEGO ALVES  ,Smartphone X10,ELETRONICO,"R$1953,55",04
+PED-0052,45102,Felipe  Rocha,Liquidificador,Casa & Cozinha,"190,62",03
+PED-0241,23 de maio de 2023,DIEGO ALVES,Livro de Python,livros,93.08,5
+PED-0161,2023-03-16,  tatiane  farias  ,Tênis Esportivo,Vestuario,"R$286,72",4
+PED-0379,26/08/2021,  Olivia Cardoso  ,Smartphone X10,ELETRÔNICOS,1953.96, 4 
+PED-0179,45607,  renato vieira  ,Tênis Esportivo,Vestuário,"R$282,05",1 un
+PED-0042,20220727,WESLEY  DUARTE,Livro de Python,Livro,"R$85,56", 4 
+PED-0425,05-02-2021,  joão da silva  ,Fone Bluetooth,Eletronicos,"265,84",1
+PED-0422,20/11/2024,  Felipe Rocha  ,Carregador Turbo,Eletrônicos,"R$ 77,02",05
+PED-0207,??,Karina Barros,Mesa Gamer,Moveis,"980,66",2
+PED-0283,02/09/2024,Maria De Souza,Jogo de Panelas,CASA E COZINHA,315.41,5 un
+PED-0255,"Oct 27, 2021",wesley  duarte, Camiseta Básica ,Vestuário,"R$51,73",5 un
+PED-0413,2024-09-25,Lucas  Pereira,Jogo de Panelas,Casa e Cozinha,364.40, 4 
+PED-0005,??,Wesley Duarte,Carregador Turbo,Eletronicos,"R$ 79,30",2 un
+PED-0257,20/05/2024,  Yasmin Lopes  ,Livro de Python,livros,"R$ 91,49",4 un
+PED-0449,3/5/2022,Zeca  Do Carmo,Liquidificador,casa e cozinha,"R$204,51",02
+PED-0101,02 de janeiro de 2023,LUCAS  PEREIRA,Camiseta Básica,Vestuário,"52,37", 2 
+PED-0227,2024-06-01,  VITOR CAMPOS  ,Jogo de Panelas,CASA E COZINHA,"360,21",02
+PED-0430,2023-02-17,  QUEILA FREITAS  ,Carregador Turbo,eletrônicos,"85,25",3
+PED-0214,2021-08-25,Mariana Ribeiro,Fone Bluetooth,Eletronicos,"248,58",2 un
+PED-0172,11 de dezembro de 2021,Sofia  Araújo,Smart TV 43,Eletronicos,"2215,54",5
+PED-0099,2022-05-02,Bruno Lima,Fone Bluetooth,ELETRÔNICOS,"R$263,70",2
+PED-0293,"May 27, 2022",LUCAS PEREIRA,Smart TV 43,eletronicos ,"R$ 2.079,91", 5 
+PED-0216,2 jan de 2024,  tatiane farias  ,Livro de SQL,Livros,"R$75,24", 1 
+PED-0062,24/04/23,maria de souza,Carregador Turbo,eletronicos ,"R$75,81",2 un
+PED-0048,2022-03-09,carla  mendes,Livro de Python,,84.65,-3
+PED-0033,09/08/2022,KARINA BARROS,Camiseta Básica,vestuario,"R$ 49,30", 4 
+PED-0268,02/06/2022,FELIPE  ROCHA,Smart TV 43,Eletronicos,"2250,41", 1 
+PED-0328,19/03/2023,KARINA  BARROS,Smart TV 43,ELETRÔNICOS,"R$2169,07",02
+PED-0201,22/6/2024,Úrsula  Pinto,Carregador Turbo,ELETRONICO,"R$72,46",5
+PED-0447,07/10/2021,maria  de souza,Smart TV 43,ELETRONICO,"R$ 2.049,19",1 un
+PED-0028,19 de outubro de 2024,  Felipe Rocha  ,Cadeira de Escritório,,761.54,5 un
+PED-0425,05-02-2021,  joão da silva  ,Fone Bluetooth,Eletronicos,"265,84",1
+PED-0231,22/10/2023,  Vitor Campos  ,Liquidificador,casa e cozinha,"204,69", 4 
+PED-0261,2022-10-20,  Maria de Souza  ,Smartphone X10,ELETRÔNICOS,"1969,27", 5 
+PED-0289,03-02-2022,Mariana Ribeiro,Smart TV 43,Eletrônicos,"2245,78",1 un
+PED-0163,7 jan de 2023,MARIA DE SOUZA,Jogo de Panelas,CASA E COZINHA,"R$ 317,48", 5 
+PED-0426,22/11/2024,henrique dias,Smart TV 43,Eletrônicos,2035.71,4
+PED-0139,20/08/2021,VITOR CAMPOS,Smart TV 43,Eletrônicos,"R$ 2.391,37", 2 
+PED-0063,44216,olivia cardoso,Liquidificador,CASA E COZINHA,180.61,3 un
+PED-0136,23/3/2022,BRUNO  LIMA,Camiseta Básica,Vestuário,53.06,01
+PED-0129,25 de março de 2023,Felipe Rocha, Smartphone X10 ,Eletrônicos,"2088,82", 3 
+PED-0240,3 jun de 2021,  diego alves  ,Fone Bluetooth,ELETRONICO,"-R$263,87",1 un
+PED-0009,01-08-2024,gabriela  nunes,Livro de SQL,Livros,76.78,1 un
+PED-0327,23/02/2023,  queila freitas  ,Cadeira de Escritório,Móveis,738.73,4
+PED-0190,06/03/2024,FELIPE  ROCHA,Smartphone X10,eletronicos ,"R$ 1.899,75", 1 
+PED-0065,10 de agosto de 2022,Henrique Dias,Cafeteira Elétrica,casa e cozinha,"R$ 167,74",3
+PED-0301,2022-11-22,THIAGO MONTEIRO,Livro de SQL,LIVROS,"69,92",5 un
+PED-0015,30/04/2022,Paulo Gomes,Fone Bluetooth,,271.21, 3 
+PED-0157,15/02/24,  NICOLAS TEIXEIRA  ,Carregador Turbo,Eletronicos,"R$ 78,80",3
+PED-0041,2021-06-27,Olivia  Cardoso,Calça Jeans,Vestuário,"149,74",2 un
+PED-0380,2023-07-09,KARINA BARROS,Smartphone X10,ELETRONICO,"1819,65",3
+PED-0298,2021-12-28,Eduarda Costa,Liquidificador,Casa e Cozinha,"R$201,51",1 un
+PED-0404,23/03/2022,JOÃO DA SILVA,Mesa Gamer,Moveis,"R$ 941,62",04
+PED-0217,sem data,Gabriela Nunes,Carregador Turbo,eletronicos ,"87,08",3
+PED-0280,"Dec 7, 2023",queila  freitas,Fone Bluetooth,ELETRÔNICOS,"R$ 225,74",01
+PED-0435,2024-10-23,JOÃO DA SILVA,Carregador Turbo,ELETRONICO,"R$78,02", 3 
+PED-0431,2021-08-25,Olivia  Cardoso,Fone Bluetooth,ELETRÔNICOS,241.31, 2 
+PED-0338,31/08/2021,  JOSÉ DOS SANTOS  ,Fone Bluetooth,ELETRONICO,"252,77",2
+PED-0237,04-05-2023,Diego  Alves,Smartphone X10,eletronicos ,,4 un
+PED-0208,"Mar 13, 2023",ZECA DO CARMO,Mesa Gamer,moveis,"R$ 980,66",4
+PED-0213,03/10/2023,,Cafeteira Elétrica,Casa & Cozinha,"R$ 161,49",2 un
+PED-0296,11/1/2023,Isabela Martins,Cafeteira Elétrica,CASA E COZINHA,147.13,4 un
+PED-0458,2022-06-30,Paulo Gomes,Smart TV 43,Eletronicos,"R$2395,17",04
+PED-0252,??,  Zeca do Carmo  ,Jogo de Panelas,casa e cozinha,"376,59",05
+PED-0447,07/10/2021,maria  de souza,Smart TV 43,ELETRONICO,"R$ 2.049,19",1 un
+PED-0066,27/09/2021,João Da Silva,Cafeteira Elétrica,CASA E COZINHA,"155,58", 2 
+PED-0304,26/09/21,  Felipe Rocha  ,Liquidificador,CASA E COZINHA,"R$194,70", 5 
+PED-0351,??,  João Da Silva  ,Liquidificador,CASA E COZINHA,198.41, 5 
+PED-0270,04/10/2022,  Henrique Dias  ,Tênis Esportivo,VESTUARIO,280.02,4 un
+PED-0202,06-01-2023,  Maria De Souza  ,Tênis Esportivo,vestuario,, 3 
+PED-0162,18 abr de 2023,  eduarda costa  ,Livro de SQL,Livro,80.11, 5 
+PED-0044,5 set de 2021,karina barros,Camiseta Básica,VESTUARIO,"R$47,42",03
+PED-0218,25/03/23,Patrícia Nogueira,Fone Bluetooth,ELETRÔNICOS,"R$ 244,31",4
+PED-0402,05-12-2023,  Gabriela Nunes  , Fone Bluetooth ,eletrônicos,245.49,05
+PED-0191,04/11/2021,Patrícia Nogueira,Calça Jeans,VESTUARIO,"R$ 136,63",5
+PED-0310,2021-03-06,josé dos santos,Calça Jeans,Vestuario,"138,88",4
+PED-0260,2023-01-09,Zeca  do Carmo,Cadeira de Escritório,Móveis,"676,37",04
+PED-0106,23/10/2024,Ana Souza,Calça Jeans,VESTUARIO,"R$ 140,27", 5 
+PED-0054,2023-08-05,Gabriela  Nunes,Cadeira de Escritório,MOVEIS,"751,60", 4 
+PED-0390,13 jan de 2024,Paulo Gomes, Liquidificador ,Casa e Cozinha,"R$185,68",05
+PED-0002,24 de julho de 2022,ana  souza,Smart TV 43,eletrônicos,"2176,66",1
+PED-0442,"Jul 25, 2024",  maria de souza  ,Tênis Esportivo,Vestuario,"R$ 282,01",5 un
+PED-0073,24/12/2021,  PATRÍCIA NOGUEIRA  ,Carregador Turbo,Eletronicos,, 3 
+PED-0050,22/9/2022,  José Dos Santos  ,Fone Bluetooth,eletronicos ,"227,89", 5 
+PED-0420,06/01/2021,João da Silva,Smart TV 43,ELETRONICO,"R$1990,90",1 un
+PED-0081,2022-03-17,  Olivia Cardoso  ,Fone Bluetooth,ELETRÔNICOS,"R$ 262,20",2
+PED-0206,16 abr de 2024,Eduarda Costa,Smartphone X10,ELETRONICO,"1718,24",03
+PED-0035,12-06-2023,Mariana  Ribeiro,Liquidificador,casa e cozinha,"R$ 179,24",4
+PED-0264,31/05/22,  Sofia Araújo  ,Fone Bluetooth,ELETRONICO,227.62,1
+PED-0428,05/07/2021,  Yasmin Lopes  ,Cadeira de Escritório,moveis,"R$ 679,12",1
+PED-0367,29/10/22,  José Dos Santos  ,Cafeteira Elétrica,Casa & Cozinha,"R$ 162,97",01
+PED-0092,2021-06-23,Mariana Ribeiro,Carregador Turbo,eletronicos ,"R$ 81,42",4
+PED-0340,"Jan 12, 2022",paulo gomes,Mesa Gamer,Móveis,926.82,02
+PED-0253,19 ago de 2022,tatiane  farias,Smart TV 43,eletronicos ,"2071,33", 5 
+PED-0053,2023-10-12,  MARIANA RIBEIRO  ,Calça Jeans,Vestuário,137.43,5
+PED-0346,2023-05-10,  Yasmin Lopes  ,Livro de Python,livros,"R$ 93,71",5
+PED-0265,4 abr de 2021,  CARLA MENDES  ,Livro de Python,Livros,94.32,4
+PED-0242,10/01/2022,  Mariana Ribeiro  ,Calça Jeans,Vestuario,"R$148,71",1
+PED-0014,25/05/2022,Rafael Moreira,Livro de Python,Livros,"R$ 96,40",1
+PED-0316,20220718,thiago monteiro,Calça Jeans,VESTUARIO,146.40, 1 
+PED-0089,4/7/2021,  QUEILA FREITAS  ,Fone Bluetooth,eletrônicos,257.13,5
+PED-0388,18/08/2024,Rafael Moreira,Smartphone X10,Eletronicos,"R$1950,16",-5
+PED-0274,27/01/2023,  Vitor Campos  ,Smart TV 43,Eletrônicos,"-2006,75",1 un
+PED-0167,4 ago de 2024,  mariana ribeiro  ,Cadeira de Escritório,moveis,"R$ 655,73",05
+PED-0329,16/03/2024,thiago monteiro,Liquidificador,CASA E COZINHA,"R$ 185,92", 1 
+PED-0185,01/05/2024,RENATO  VIEIRA,Smart TV 43,ELETRÔNICOS,"R$2198,82",4
+PED-0135,09-04-2024,  RENATO VIEIRA  ,Fone Bluetooth,ELETRÔNICOS,-258.91, 3 
+PED-0307,27/05/2022,Yasmin Lopes,Jogo de Panelas,casa e cozinha,"345,50",3 un
+PED-0272,17/03/21,Rafael  Moreira,Livro de Python,livros,"91,52",2
+PED-0320,"May 2, 2023",Maria  De Souza, Calça Jeans ,VESTUARIO,"R$141,52",05
+PED-0244,2021-05-10,,Tênis Esportivo,vestuario,"296,34",5
+PED-0055,14/7/2024,Henrique  Dias, Fone Bluetooth ,eletrônicos,"R$ 226,35",04
+PED-0364,2024-06-17,  Lucas Pereira  ,Carregador Turbo,ELETRONICO,85.67,4 un
+PED-0051,04 de junho de 2023,THIAGO MONTEIRO,Fone Bluetooth,ELETRÔNICOS,"R$ 254,80",03
+PED-0457,29/5/2023,Eduarda Costa,Smartphone X10,eletronicos ,1862.30,04
+PED-0175,2022-08-23,ISABELA MARTINS,Calça Jeans,Vestuário,"R$153,30",2 un
+PED-0446,2022-04-29,DIEGO ALVES,Camiseta Básica,Vestuario,51.76,4
+PED-0190,06/03/2024,FELIPE  ROCHA,Smartphone X10,eletronicos ,"R$ 1.899,75", 1 
+PED-0135,09-04-2024,  RENATO VIEIRA  ,Fone Bluetooth,ELETRÔNICOS,-258.91, 3 
+PED-0188,7/6/2024,joão da silva, Tênis Esportivo ,Vestuário,"276,87",5 un
+PED-0170,45617,  tatiane farias  ,Liquidificador,Casa & Cozinha,"195,05",01
+PED-0059,20221111,PATRÍCIA  NOGUEIRA,Jogo de Panelas,,"R$382,47",1 un
+PED-0049,"Dec 10, 2024",Carla  Mendes,Camiseta Básica,vestuario,"R$51,97",02
+PED-0345,9 dez de 2023,  yasmin lopes  ,Cadeira de Escritório,moveis,"R$680,71",02
+PED-0236,22-04-2024,  DIEGO ALVES  ,Smart TV 43,ELETRÔNICOS,"R$ 2.301,95",1
+PED-0253,19 ago de 2022,tatiane  farias,Smart TV 43,eletronicos ,"2071,33", 5 
+PED-0022,27/1/2023,  EDUARDA COSTA  ,Jogo de Panelas,Casa e Cozinha,"R$317,43",2 un
+PED-0314,5/11/2024,TATIANE FARIAS,Carregador Turbo,ELETRÔNICOS,"R$79,90",4 un
+PED-0460,2024-05-08,  DIEGO ALVES  ,Mesa Gamer,MOVEIS,"R$ 886,09", 1 
+PED-0161,2023-03-16,tatiane  farias,Tênis Esportivo,Vestuario,"R$286,72",4
+PED-0277,8 nov de 2022,Paulo Gomes,Cadeira de Escritório,Moveis,,01
+PED-0444,07 de outubro de 2024,felipe  rocha,Cafeteira Elétrica,Casa & Cozinha,160.39,5
+PED-0192,31/02/2023,  Carla Mendes  ,Carregador Turbo,Eletrônicos,"75,48",05
+PED-0386,29 de maio de 2022,ana  souza,Fone Bluetooth,eletronicos ,"R$253,47",3
+PED-0294,45205,  Renato Vieira  ,Calça Jeans,VESTUARIO,"R$143,28", 1 
+PED-0414,32/13/2024,  Úrsula Pinto  ,Calça Jeans,vestuario,130.28, 3 
+PED-0344,13/07/2023,  olivia cardoso  ,Tênis Esportivo,vestuario,"R$ 294,72", 1 
+PED-0258,26/11/2021,,Jogo de Panelas,Casa e Cozinha,"333,40",5 un
+PED-0309,2022-08-01,WESLEY DUARTE,Carregador Turbo,,87.45, 3 
+PED-0150,12-10-2024,TATIANE  FARIAS,Jogo de Panelas,CASA E COZINHA,"371,81", 4 
+PED-0131,45505,José Dos Santos,Carregador Turbo,eletrônicos,"R$81,67",01
+PED-0152,17/12/2021,Patrícia  Nogueira,Cadeira de Escritório,Móveis,631.23,3
+PED-0360,02/10/2022,  zeca do carmo  ,Jogo de Panelas,CASA E COZINHA,"R$ 368,53",3 un
+PED-0100,2024-03-14,Vitor Campos,Cafeteira Elétrica,Casa e Cozinha,155.19,1 un
+PED-0373,"Oct 18, 2023",  Henrique Dias  ,Cafeteira Elétrica,Casa e Cozinha,144.15, 3 
+PED-0088,10/10/2022,  Carla Mendes  ,Livro de SQL,Livros,81.96,1 un
+PED-0459,21/06/2022,Olivia  Cardoso,Smartphone X10,Eletrônicos,"1820,18", 4 
+PED-0331,16 de novembro de 2021,PATRÍCIA NOGUEIRA,Smart TV 43,Eletronicos,, 1 
+PED-0215,"Apr 9, 2022",SOFIA ARAÚJO,Liquidificador,Casa & Cozinha,"R$188,57", 5 
+PED-0287,N/A,JOÃO  DA SILVA,Smartphone X10,eletrônicos,"R$1786,55", 1 
+PED-0122,10/12/2023,Thiago Monteiro,Cafeteira Elétrica,Casa e Cozinha,159.27, 3 
+PED-0390,13 jan de 2024,paulo gomes, Liquidificador ,Casa e Cozinha,"R$185,68",05
+PED-0021,2021-01-08,Eduarda Costa,Livro de SQL,Livro,"R$ 71,55",01
+PED-0189,05 de julho de 2022,  DIEGO ALVES  ,Carregador Turbo,Eletrônicos,"R$ 77,85",4 un
+PED-0072,sem data,sofia  araújo,Smartphone X10,Eletronicos,"R$ 2.008,88",03
+PED-0107,7/6/2021,Queila  Freitas,Calça Jeans,Vestuário,136.32,5
+PED-0271,26 dez de 2021,carla  mendes,Liquidificador,Casa e Cozinha,"R$ 191,86", 5 
+PED-0349,01/01/2022,  joão da silva  ,Fone Bluetooth,Eletrônicos,"245,75", 3 
+PED-0436,05 de dezembro de 2022,  RAFAEL MOREIRA  ,Jogo de Panelas,Casa & Cozinha,333.22,4
+PED-0103,17/08/2024,LUCAS  PEREIRA,Camiseta Básica,VESTUARIO,45.28, 4 
