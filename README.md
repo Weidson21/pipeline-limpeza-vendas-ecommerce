@@ -175,7 +175,7 @@ python -m pip install -r requirements.txt
 ### 4. Execute o pipeline
 
 ```bash
-python pipiline_limpeza.py
+python pipeline_limpeza.py
 ```
 
 Após a execução, o programa apresentará um diagnóstico dos dados antes e depois da limpeza, um resumo das correções realizadas e os resultados das consultas SQL.
