@@ -5,7 +5,7 @@
 !.gitignore
 
 # Arquivos do projeto que serão versionados
-!pipiline_limpeza.py
+!pipeline_limpeza.py
 !vendas_brutas_antes.csv
 !vendas_limpas_depois.csv
 !requirements.txt

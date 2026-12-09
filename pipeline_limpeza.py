@@ -1,5 +1,5 @@
 """
-pipiline_limpeza.py
+pipeline_limpeza.py
 ===================
 Pipeline de limpeza (ETL) das vendas de um pequeno e-commerce.
 
