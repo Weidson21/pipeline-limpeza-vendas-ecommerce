@@ -157,7 +157,7 @@ O banco `ecommerce.db` também é criado automaticamente e contém a tabela `ven
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/pipeline-limpeza-vendas-ecommerce.git
+git clone https://github.com/Weidson21/pipeline-limpeza-vendas-ecommerce.git
 ```
 
 ### 2. Entre na pasta do projeto
