@@ -218,7 +218,3 @@ O desenvolvimento deste projeto proporcionou a aplicação prática de conceitos
 - Criação de validações adicionais de qualidade dos dados.
 - Desenvolvimento de um fluxo automatizado de execução.
 - Expansão das análises utilizando SQL.
-
----
-
-**Projeto desenvolvido para fins de estudo e prática em Engenharia de Dados.**
